@@ -1612,3 +1612,5 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-11-28 16:45,2026-11-28 16:51,BTCUSDT,AL,3,59635.7,67.9,88.371,59503.1,59900.8,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
 2026-11-28 16:45,2026-11-28 16:51,ETHUSDT,AL,3,1654.68,63.8,3.0162,1650.16,1663.73,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
 2026-11-28 16:45,2026-11-28 16:51,BCHUSDT,AL,3,206.3,61.0,0.387986,205.718,207.464,EMA kesişimi | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-11-28 16:50,2026-11-28 16:55,BTCUSDT,AL,3,59550.1,60.0,89.5488,59415.8,59818.8,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-11-28 16:50,2026-11-28 16:55,INITUSDT,AL,3,0.09261,69.3,0.00131889,0.0906317,0.0965667,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m

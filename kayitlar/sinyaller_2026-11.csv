@@ -1834,3 +1834,12 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-11-29 08:20,2026-11-29 08:25,PUMPUSDT,SAT,-3,0.002518,25.4,1.35264e-05,0.00253829,0.00247742,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-11-29 08:20,2026-11-29 08:25,FILUSDT,SAT,-3,0.5001,17.5,0.00210653,0.50326,0.49378,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
 2026-11-29 08:20,2026-11-29 08:25,AAVEUSDT,SAT,-3,90.2,27.0,0.267585,90.6014,89.3972,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-11-29 08:25,2026-11-29 08:31,SOLUSDT,SAT,-4,70.01,24.5,0.232801,70.3592,69.3116,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-11-29 08:25,2026-11-29 08:31,HYPEUSDT,SAT,-3,62.22,29.9,0.261154,62.6117,61.4365,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-11-29 08:25,2026-11-29 08:31,PEPEUSDT,SAT,-3,3.32e-06,35.7,2.15631e-08,3.35234e-06,3.25531e-06,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-11-29 08:25,2026-11-29 08:31,ASTERUSDT,SAT,-3,0.4926,32.1,0.0012206,0.494431,0.488938,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-11-29 08:25,2026-11-29 08:31,ICPUSDT,SAT,-3,1.888,41.4,0.00765141,1.89948,1.86505,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
+2026-11-29 08:25,2026-11-29 08:31,GRAMUSDT,SAT,-3,0.943,26.6,0.00298799,0.947482,0.934036,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-11-29 08:25,2026-11-29 08:31,PUMPUSDT,SAT,-3,0.002523,29.2,1.42745e-05,0.00254441,0.00248018,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-11-29 08:25,2026-11-29 08:31,FILUSDT,SAT,-3,0.5005,20.6,0.00218463,0.503777,0.493946,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-11-29 08:25,2026-11-29 08:31,AAVEUSDT,SAT,-3,90.03,24.8,0.285615,90.4584,89.1732,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m

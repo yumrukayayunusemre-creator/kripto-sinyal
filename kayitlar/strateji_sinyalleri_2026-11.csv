@@ -42211,3 +42211,103 @@ mum_zamani_utc,coin,strateji,yon,fiyat,periyot
 2026-11-29 23:25,ZROUSDT,MACD kesişimi,AL,1.11,5m
 2026-11-29 23:25,ESPUSDT,MACD kesişimi,AL,0.07123,5m
 2026-11-29 23:25,SOXSBUSDT,EMA kesişimi,SAT,54.06,5m
+2026-11-29 23:30,BTCUSDT,Bollinger + hacim patlaması,AL,59823.3,5m
+2026-11-29 23:30,BTCUSDT,Supertrend dönüşü,AL,59823.3,5m
+2026-11-29 23:30,BTCUSDT,Donchian kırılımı,AL,59823.3,5m
+2026-11-29 23:30,ETHUSDT,Bollinger + hacim patlaması,AL,1649.11,5m
+2026-11-29 23:30,ETHUSDT,Supertrend dönüşü,AL,1649.11,5m
+2026-11-29 23:30,ETHUSDT,Donchian kırılımı,AL,1649.11,5m
+2026-11-29 23:30,SOLUSDT,Bollinger + hacim patlaması,AL,71.01,5m
+2026-11-29 23:30,SOLUSDT,Supertrend dönüşü,AL,71.01,5m
+2026-11-29 23:30,SOLUSDT,Donchian kırılımı,AL,71.01,5m
+2026-11-29 23:30,ZECUSDT,Bollinger + hacim patlaması,AL,735.5,5m
+2026-11-29 23:30,ZECUSDT,Supertrend dönüşü,AL,735.5,5m
+2026-11-29 23:30,ZECUSDT,Donchian kırılımı,AL,735.5,5m
+2026-11-29 23:30,XRPUSDT,Bollinger + hacim patlaması,AL,0.9347,5m
+2026-11-29 23:30,XRPUSDT,Supertrend dönüşü,AL,0.9347,5m
+2026-11-29 23:30,XRPUSDT,Donchian kırılımı,AL,0.9347,5m
+2026-11-29 23:30,BNBUSDT,Bollinger + hacim patlaması,AL,552.82,5m
+2026-11-29 23:30,BNBUSDT,Supertrend dönüşü,AL,552.82,5m
+2026-11-29 23:30,BNBUSDT,Donchian kırılımı,AL,552.82,5m
+2026-11-29 23:30,NEARUSDT,Supertrend dönüşü,AL,2.926,5m
+2026-11-29 23:30,WLFIUSDT,Supertrend dönüşü,SAT,0.0155,5m
+2026-11-29 23:30,HYPEUSDT,Bollinger + hacim patlaması,AL,64.41,5m
+2026-11-29 23:30,HYPEUSDT,Supertrend dönüşü,AL,64.41,5m
+2026-11-29 23:30,HYPEUSDT,Donchian kırılımı,AL,64.41,5m
+2026-11-29 23:30,PEPEUSDT,Bollinger + hacim patlaması,AL,3.46e-06,5m
+2026-11-29 23:30,PEPEUSDT,Supertrend dönüşü,AL,3.46e-06,5m
+2026-11-29 23:30,PEPEUSDT,Donchian kırılımı,AL,3.46e-06,5m
+2026-11-29 23:30,TRXUSDT,RSI dönüşü,AL,0.2984,5m
+2026-11-29 23:30,TRXUSDT,MACD kesişimi,AL,0.2984,5m
+2026-11-29 23:30,TRXUSDT,Supertrend dönüşü,AL,0.2984,5m
+2026-11-29 23:30,DOGEUSDT,Supertrend dönüşü,AL,0.05708,5m
+2026-11-29 23:30,DOGEUSDT,Donchian kırılımı,AL,0.05708,5m
+2026-11-29 23:30,UNIUSDT,Supertrend dönüşü,AL,4.612,5m
+2026-11-29 23:30,LINKUSDT,Supertrend dönüşü,AL,9.116,5m
+2026-11-29 23:30,SUIUSDT,Bollinger + hacim patlaması,AL,0.6523,5m
+2026-11-29 23:30,SUIUSDT,Supertrend dönüşü,AL,0.6523,5m
+2026-11-29 23:30,SUIUSDT,Donchian kırılımı,AL,0.6523,5m
+2026-11-29 23:30,ENAUSDT,Bollinger + hacim patlaması,AL,0.0984,5m
+2026-11-29 23:30,ENAUSDT,Supertrend dönüşü,AL,0.0984,5m
+2026-11-29 23:30,TAOUSDT,Bollinger + hacim patlaması,AL,184.0,5m
+2026-11-29 23:30,TAOUSDT,Supertrend dönüşü,AL,184.0,5m
+2026-11-29 23:30,TAOUSDT,Donchian kırılımı,AL,184.0,5m
+2026-11-29 23:30,ADAUSDT,Bollinger + hacim patlaması,AL,0.1433,5m
+2026-11-29 23:30,ADAUSDT,Supertrend dönüşü,AL,0.1433,5m
+2026-11-29 23:30,ADAUSDT,Donchian kırılımı,AL,0.1433,5m
+2026-11-29 23:30,ONDOUSDT,Bollinger + hacim patlaması,AL,0.276,5m
+2026-11-29 23:30,ONDOUSDT,Supertrend dönüşü,AL,0.276,5m
+2026-11-29 23:30,ONDOUSDT,Donchian kırılımı,AL,0.276,5m
+2026-11-29 23:30,LTCUSDT,Bollinger + hacim patlaması,AL,43.47,5m
+2026-11-29 23:30,LTCUSDT,Supertrend dönüşü,AL,43.47,5m
+2026-11-29 23:30,LTCUSDT,Donchian kırılımı,AL,43.47,5m
+2026-11-29 23:30,RWUSDUSDT,EMA kesişimi,SAT,0.9999,5m
+2026-11-29 23:30,BCHUSDT,MACD kesişimi,AL,210.1,5m
+2026-11-29 23:30,BCHUSDT,Supertrend dönüşü,AL,210.1,5m
+2026-11-29 23:30,AAVEUSDT,Supertrend dönüşü,AL,90.95,5m
+2026-11-29 23:30,PUMPUSDT,Bollinger + hacim patlaması,AL,0.002631,5m
+2026-11-29 23:30,PUMPUSDT,Supertrend dönüşü,AL,0.002631,5m
+2026-11-29 23:30,PUMPUSDT,Donchian kırılımı,AL,0.002631,5m
+2026-11-29 23:30,FETUSDT,Supertrend dönüşü,AL,0.123,5m
+2026-11-29 23:30,FETUSDT,Donchian kırılımı,AL,0.123,5m
+2026-11-29 23:30,NVDABUSDT,EMA kesişimi,AL,151.07,5m
+2026-11-29 23:30,NVDABUSDT,Bollinger + hacim patlaması,AL,151.07,5m
+2026-11-29 23:30,NVDABUSDT,Supertrend dönüşü,AL,151.07,5m
+2026-11-29 23:30,NVDABUSDT,Donchian kırılımı,AL,151.07,5m
+2026-11-29 23:30,AVAXUSDT,Supertrend dönüşü,AL,6.355,5m
+2026-11-29 23:30,MSTRBUSDT,Bollinger + hacim patlaması,AL,81.59,5m
+2026-11-29 23:30,MSTRBUSDT,Supertrend dönüşü,AL,81.59,5m
+2026-11-29 23:30,MSTRBUSDT,Donchian kırılımı,AL,81.59,5m
+2026-11-29 23:30,WLDUSDT,Bollinger + hacim patlaması,AL,0.2396,5m
+2026-11-29 23:30,WLDUSDT,Supertrend dönüşü,AL,0.2396,5m
+2026-11-29 23:30,WLDUSDT,Donchian kırılımı,AL,0.2396,5m
+2026-11-29 23:30,CRCLBUSDT,Supertrend dönüşü,AL,49.87,5m
+2026-11-29 23:30,OPUSDT,Supertrend dönüşü,AL,0.0694,5m
+2026-11-29 23:30,INJUSDT,Supertrend dönüşü,AL,6.07,5m
+2026-11-29 23:30,INJUSDT,Donchian kırılımı,AL,6.07,5m
+2026-11-29 23:30,WBTCUSDT,Bollinger + hacim patlaması,AL,59895.4,5m
+2026-11-29 23:30,WBTCUSDT,Supertrend dönüşü,AL,59895.4,5m
+2026-11-29 23:30,WBTCUSDT,Donchian kırılımı,AL,59895.4,5m
+2026-11-29 23:30,MUBUSDT,Supertrend dönüşü,AL,662.28,5m
+2026-11-29 23:30,XLMUSDT,Supertrend dönüşü,AL,0.1217,5m
+2026-11-29 23:30,XLMUSDT,Donchian kırılımı,AL,0.1217,5m
+2026-11-29 23:30,GRAMUSDT,Supertrend dönüşü,AL,0.977,5m
+2026-11-29 23:30,GRAMUSDT,Donchian kırılımı,AL,0.977,5m
+2026-11-29 23:30,LDOUSDT,Supertrend dönüşü,AL,0.2313,5m
+2026-11-29 23:30,SEIUSDT,Bollinger + hacim patlaması,AL,0.03759,5m
+2026-11-29 23:30,SEIUSDT,Supertrend dönüşü,AL,0.03759,5m
+2026-11-29 23:30,SEIUSDT,Donchian kırılımı,AL,0.03759,5m
+2026-11-29 23:30,ICPUSDT,Bollinger + hacim patlaması,AL,1.908,5m
+2026-11-29 23:30,ICPUSDT,Donchian kırılımı,AL,1.908,5m
+2026-11-29 23:30,HBARUSDT,Bollinger + hacim patlaması,AL,0.05182,5m
+2026-11-29 23:30,HBARUSDT,Supertrend dönüşü,AL,0.05182,5m
+2026-11-29 23:30,HBARUSDT,Donchian kırılımı,AL,0.05182,5m
+2026-11-29 23:30,PENDLEUSDT,Supertrend dönüşü,AL,1.16,5m
+2026-11-29 23:30,ARBUSDT,Bollinger + hacim patlaması,AL,0.1095,5m
+2026-11-29 23:30,ARBUSDT,Supertrend dönüşü,AL,0.1095,5m
+2026-11-29 23:30,ARBUSDT,Donchian kırılımı,AL,0.1095,5m
+2026-11-29 23:30,PEOPLEUSDT,Supertrend dönüşü,AL,0.00473,5m
+2026-11-29 23:30,CFGUSDT,Donchian kırılımı,AL,0.0605,5m
+2026-11-29 23:30,QNTUSDT,Supertrend dönüşü,AL,135.41,5m
+2026-11-29 23:30,ATOMUSDT,Supertrend dönüşü,AL,1.157,5m
+2026-11-29 23:30,ATOMUSDT,Donchian kırılımı,AL,1.157,5m

@@ -2000,3 +2000,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-11-29 22:50,2026-11-29 22:55,EWYBUSDT,AL,3,139.61,51.0,0.251854,139.232,140.366,RSI dönüşü | MACD kesişimi | Supertrend dönüşü,evet,5m
 2026-11-29 22:55,2026-11-29 23:01,SOXLBUSDT,AL,3,38.29,54.2,0.289014,37.8565,39.157,RSI dönüşü | MACD kesişimi | Supertrend dönüşü,hayır (bekleme süresi),5m
 2026-11-29 22:55,2026-11-29 23:01,EWYBUSDT,AL,3,139.24,43.1,0.270293,138.835,140.051,RSI dönüşü | MACD kesişimi | Supertrend dönüşü,hayır (bekleme süresi),5m
+2026-11-29 23:00,2026-11-29 23:05,THEUSDT,SAT,-4,0.029,30.9,0.000214877,0.0293223,0.0283554,Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m

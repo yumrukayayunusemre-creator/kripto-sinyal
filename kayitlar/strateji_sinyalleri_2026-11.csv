@@ -38216,3 +38216,90 @@ mum_zamani_utc,coin,strateji,yon,fiyat,periyot
 2026-11-29 08:15,INJUSDT,RSI dönüşü,AL,6.128,5m
 2026-11-29 08:15,LISTAUSDT,Supertrend dönüşü,SAT,0.1006,5m
 2026-11-29 08:15,OPGUSDT,Stochastic RSI,SAT,0.1768,5m
+2026-11-29 08:20,BTCUSDT,Bollinger + hacim patlaması,SAT,58823.5,5m
+2026-11-29 08:20,BTCUSDT,Donchian kırılımı,SAT,58823.5,5m
+2026-11-29 08:20,ETHUSDT,Bollinger + hacim patlaması,SAT,1627.09,5m
+2026-11-29 08:20,ETHUSDT,Donchian kırılımı,SAT,1627.09,5m
+2026-11-29 08:20,SOLUSDT,EMA kesişimi,SAT,70.03,5m
+2026-11-29 08:20,SOLUSDT,Bollinger + hacim patlaması,SAT,70.03,5m
+2026-11-29 08:20,SOLUSDT,Supertrend dönüşü,SAT,70.03,5m
+2026-11-29 08:20,SOLUSDT,Donchian kırılımı,SAT,70.03,5m
+2026-11-29 08:20,ZECUSDT,Bollinger + hacim patlaması,SAT,704.02,5m
+2026-11-29 08:20,ZECUSDT,Donchian kırılımı,SAT,704.02,5m
+2026-11-29 08:20,WLFIUSDT,Bollinger + hacim patlaması,SAT,0.0169,5m
+2026-11-29 08:20,XRPUSDT,Bollinger + hacim patlaması,SAT,0.923,5m
+2026-11-29 08:20,XRPUSDT,Donchian kırılımı,SAT,0.923,5m
+2026-11-29 08:20,BNBUSDT,Bollinger + hacim patlaması,SAT,547.89,5m
+2026-11-29 08:20,BNBUSDT,Donchian kırılımı,SAT,547.89,5m
+2026-11-29 08:20,NEARUSDT,Bollinger + hacim patlaması,SAT,2.912,5m
+2026-11-29 08:20,NEARUSDT,Donchian kırılımı,SAT,2.912,5m
+2026-11-29 08:20,HYPEUSDT,Bollinger + hacim patlaması,SAT,62.23,5m
+2026-11-29 08:20,HYPEUSDT,Supertrend dönüşü,SAT,62.23,5m
+2026-11-29 08:20,HYPEUSDT,Donchian kırılımı,SAT,62.23,5m
+2026-11-29 08:20,TRXUSDT,Bollinger + hacim patlaması,SAT,0.2996,5m
+2026-11-29 08:20,TRXUSDT,Donchian kırılımı,SAT,0.2996,5m
+2026-11-29 08:20,DOGEUSDT,Bollinger + hacim patlaması,SAT,0.05602,5m
+2026-11-29 08:20,DOGEUSDT,Donchian kırılımı,SAT,0.05602,5m
+2026-11-29 08:20,PEPEUSDT,Bollinger + hacim patlaması,SAT,3.32e-06,5m
+2026-11-29 08:20,PEPEUSDT,Supertrend dönüşü,SAT,3.32e-06,5m
+2026-11-29 08:20,PEPEUSDT,Donchian kırılımı,SAT,3.32e-06,5m
+2026-11-29 08:20,OPUSDT,Donchian kırılımı,SAT,0.0672,5m
+2026-11-29 08:20,SUIUSDT,Bollinger + hacim patlaması,SAT,0.6457,5m
+2026-11-29 08:20,SUIUSDT,Donchian kırılımı,SAT,0.6457,5m
+2026-11-29 08:20,LINKUSDT,Bollinger + hacim patlaması,SAT,9.203,5m
+2026-11-29 08:20,LINKUSDT,Supertrend dönüşü,SAT,9.203,5m
+2026-11-29 08:20,LINKUSDT,Donchian kırılımı,SAT,9.203,5m
+2026-11-29 08:20,ONDOUSDT,MACD kesişimi,SAT,0.2696,5m
+2026-11-29 08:20,ONDOUSDT,Donchian kırılımı,SAT,0.2696,5m
+2026-11-29 08:20,SOXLBUSDT,Bollinger + hacim patlaması,SAT,36.58,5m
+2026-11-29 08:20,SOXLBUSDT,Donchian kırılımı,SAT,36.58,5m
+2026-11-29 08:20,UNIUSDT,Bollinger + hacim patlaması,SAT,4.617,5m
+2026-11-29 08:20,UNIUSDT,Donchian kırılımı,SAT,4.617,5m
+2026-11-29 08:20,LTCUSDT,Bollinger + hacim patlaması,SAT,43.26,5m
+2026-11-29 08:20,LTCUSDT,Donchian kırılımı,SAT,43.26,5m
+2026-11-29 08:20,ACEUSDT,Stochastic RSI,AL,0.0871,5m
+2026-11-29 08:20,TAOUSDT,Donchian kırılımı,SAT,178.6,5m
+2026-11-29 08:20,WCTUSDT,Stochastic RSI,SAT,0.02623,5m
+2026-11-29 08:20,ADAUSDT,Bollinger + hacim patlaması,SAT,0.1424,5m
+2026-11-29 08:20,ADAUSDT,Donchian kırılımı,SAT,0.1424,5m
+2026-11-29 08:20,THEUSDT,MACD kesişimi,AL,0.0316,5m
+2026-11-29 08:20,ENAUSDT,Bollinger + hacim patlaması,SAT,0.0988,5m
+2026-11-29 08:20,ENAUSDT,Donchian kırılımı,SAT,0.0988,5m
+2026-11-29 08:20,SENTUSDT,MACD kesişimi,SAT,0.02561,5m
+2026-11-29 08:20,WLDUSDT,Bollinger + hacim patlaması,SAT,0.2376,5m
+2026-11-29 08:20,WLDUSDT,Donchian kırılımı,SAT,0.2376,5m
+2026-11-29 08:20,ASTERUSDT,Bollinger + hacim patlaması,SAT,0.4927,5m
+2026-11-29 08:20,ASTERUSDT,Supertrend dönüşü,SAT,0.4927,5m
+2026-11-29 08:20,ASTERUSDT,Donchian kırılımı,SAT,0.4927,5m
+2026-11-29 08:20,WBTCUSDT,Bollinger + hacim patlaması,SAT,58840.3,5m
+2026-11-29 08:20,WBTCUSDT,Donchian kırılımı,SAT,58840.3,5m
+2026-11-29 08:20,NVDABUSDT,Bollinger + hacim patlaması,SAT,149.01,5m
+2026-11-29 08:20,NVDABUSDT,Donchian kırılımı,SAT,149.01,5m
+2026-11-29 08:20,ICPUSDT,MACD kesişimi,SAT,1.889,5m
+2026-11-29 08:20,ICPUSDT,Supertrend dönüşü,SAT,1.889,5m
+2026-11-29 08:20,FETUSDT,Bollinger + hacim patlaması,SAT,0.1204,5m
+2026-11-29 08:20,FETUSDT,MACD kesişimi,SAT,0.1204,5m
+2026-11-29 08:20,FETUSDT,Donchian kırılımı,SAT,0.1204,5m
+2026-11-29 08:20,BCHUSDT,Donchian kırılımı,SAT,206.5,5m
+2026-11-29 08:20,AVAXUSDT,Bollinger + hacim patlaması,SAT,6.368,5m
+2026-11-29 08:20,AVAXUSDT,Donchian kırılımı,SAT,6.368,5m
+2026-11-29 08:20,INJUSDT,Bollinger + hacim patlaması,SAT,6.069,5m
+2026-11-29 08:20,INJUSDT,Donchian kırılımı,SAT,6.069,5m
+2026-11-29 08:20,XAUTUSDT,Bollinger + hacim patlaması,SAT,3646.74,5m
+2026-11-29 08:20,XAUTUSDT,Donchian kırılımı,SAT,3646.74,5m
+2026-11-29 08:20,GRAMUSDT,Bollinger + hacim patlaması,SAT,0.943,5m
+2026-11-29 08:20,GRAMUSDT,Supertrend dönüşü,SAT,0.943,5m
+2026-11-29 08:20,GRAMUSDT,Donchian kırılımı,SAT,0.943,5m
+2026-11-29 08:20,PUMPUSDT,Bollinger + hacim patlaması,SAT,0.002518,5m
+2026-11-29 08:20,PUMPUSDT,Supertrend dönüşü,SAT,0.002518,5m
+2026-11-29 08:20,PUMPUSDT,Donchian kırılımı,SAT,0.002518,5m
+2026-11-29 08:20,CFGUSDT,RSI dönüşü,AL,0.06,5m
+2026-11-29 08:20,XLMUSDT,Bollinger + hacim patlaması,SAT,0.1218,5m
+2026-11-29 08:20,XLMUSDT,Donchian kırılımı,SAT,0.1218,5m
+2026-11-29 08:20,FILUSDT,Bollinger + hacim patlaması,SAT,0.5001,5m
+2026-11-29 08:20,FILUSDT,MACD kesişimi,SAT,0.5001,5m
+2026-11-29 08:20,FILUSDT,Donchian kırılımı,SAT,0.5001,5m
+2026-11-29 08:20,AAVEUSDT,Bollinger + hacim patlaması,SAT,90.2,5m
+2026-11-29 08:20,AAVEUSDT,MACD kesişimi,SAT,90.2,5m
+2026-11-29 08:20,AAVEUSDT,Donchian kırılımı,SAT,90.2,5m
+2026-11-29 08:20,OPGUSDT,EMA kesişimi,AL,0.177,5m

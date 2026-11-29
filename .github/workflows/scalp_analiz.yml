@@ -1,0 +1,27 @@
+name: Scalp botu sinyal analizi
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  analiz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pandas numpy requests
+      - run: python scalp_analiz/degerlendir.py
+      - name: Sonuçları kaydet
+        run: |
+          git config user.name "sinyal-bot"
+          git config user.email "sinyal-bot@users.noreply.github.com"
+          git add scalp_analiz/sonuclar.csv.gz
+          git diff --cached --quiet && exit 0
+          git commit -m "scalp analiz sonuçları [skip ci]"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 7; done

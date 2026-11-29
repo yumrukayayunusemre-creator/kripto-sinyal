@@ -1744,3 +1744,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-11-29 02:30,2026-11-29 02:35,AVAXUSDT,SAT,-3,6.429,37.2,0.00988261,6.44382,6.39935,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-11-29 02:30,2026-11-29 02:35,AAVEUSDT,SAT,-3,91.55,39.0,0.162516,91.7938,91.0625,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
 2026-11-29 02:45,2026-11-29 02:50,NIGHTUSDT,AL,4,0.05578,76.7,0.000441464,0.0551178,0.0571044,Bollinger + hacim patlaması | MACD kesişimi | Stochastic RSI | Donchian kırılımı,evet,5m
+2026-11-29 03:00,2026-11-29 03:05,SENTUSDT,AL,3,0.02519,64.8,0.000169179,0.0249362,0.0256975,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü,evet,5m

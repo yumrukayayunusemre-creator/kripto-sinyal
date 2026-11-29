@@ -1768,3 +1768,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-11-29 04:25,2026-11-29 04:31,THEUSDT,AL,5,0.0317,61.8,0.000558257,0.0308626,0.0333748,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-11-29 04:25,2026-11-29 04:31,KAVAUSDT,AL,4,0.0274,65.2,8.24863e-05,0.0272763,0.0276475,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-11-29 04:30,2026-11-29 04:35,THEUSDT,AL,5,0.0314,57.9,0.000554095,0.0305689,0.0330623,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-11-29 04:40,2026-11-29 04:45,INITUSDT,AL,3,0.08797,69.6,0.000833216,0.0867202,0.0904696,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,evet,5m

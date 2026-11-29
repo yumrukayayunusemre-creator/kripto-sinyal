@@ -2051,3 +2051,5 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-11-29 23:40,2026-11-29 23:45,MARSCOINUSDT,AL,3,0.031,63.6,0.000253539,0.0306197,0.0317606,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-11-29 23:40,2026-11-29 23:45,ESPUSDT,AL,3,0.07196,61.6,0.000282188,0.0715367,0.0728066,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-11-29 23:40,2026-11-29 23:45,FILUSDT,AL,3,0.5123,59.6,0.00251928,0.508521,0.519858,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-11-29 23:45,2026-11-29 23:50,MARSCOINUSDT,AL,3,0.0308,57.6,0.000256858,0.0304147,0.0315706,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-11-29 23:45,2026-11-29 23:50,ESPUSDT,AL,3,0.07183,57.8,0.000271317,0.071423,0.072644,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m

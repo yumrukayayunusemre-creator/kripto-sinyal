@@ -2239,3 +2239,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-11-30 10:30,2026-11-30 10:35,牛来USDT,SAT,-4,0.04549,33.6,0.000458476,0.0461777,0.0441146,MACD kesişimi | Supertrend dönüşü | Stochastic RSI | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-11-30 10:35,2026-11-30 10:41,牛来USDT,SAT,-3,0.04532,32.2,0.000458585,0.0460079,0.0439442,MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-11-30 10:50,2026-11-30 10:55,SNXXBUSDT,AL,3,2.22,65.6,0.019671,2.19049,2.27901,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-11-30 10:55,2026-11-30 11:01,SNXXBUSDT,AL,3,2.25,71.5,0.0204088,2.21939,2.31123,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m

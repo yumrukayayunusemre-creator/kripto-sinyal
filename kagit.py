@@ -49,6 +49,35 @@ def gunluk(sym, limit=400):
     return df[["close", "qvol"]].astype(float)
 
 
+KAYMA_CSV = os.path.join(KLASOR, "kayma.csv")
+NOTIONALLER = (1_000, 10_000, 100_000)
+
+
+def kayma_olc(sym, yon):
+    """Gerçek emir defterinden piyasa emri kayması (baz puan, orta fiyata göre) — farklı işlem büyüklükleri için."""
+    try:
+        d = requests.get(f"{API}/depth", params={"symbol": sym, "limit": 1000}, timeout=15).json()
+        bids = [(float(p), float(q)) for p, q in d["bids"]]
+        asks = [(float(p), float(q)) for p, q in d["asks"]]
+        orta = (bids[0][0] + asks[0][0]) / 2
+        taraf = asks if yon == "AL" else bids
+        sonuc = {"spread_bp": (asks[0][0] - bids[0][0]) / orta * 1e4}
+        for n in NOTIONALLER:
+            kalan, maliyet, miktar = n, 0.0, 0.0
+            for p, q in taraf:
+                al = min(kalan, p * q)
+                maliyet += al
+                miktar += al / p
+                kalan -= al
+                if kalan <= 0:
+                    break
+            sonuc[f"kayma_bp_{n}"] = (abs(maliyet / miktar - orta) / orta * 1e4) if kalan <= 0 else None
+        return sonuc
+    except Exception as e:  # noqa
+        print("kayma ölçülemedi", sym, e)
+        return None
+
+
 def evren(C, Q, gun):
     ay_bas = gun.replace(day=1)
     h = Q.loc[:ay_bas - pd.Timedelta(days=1)].tail(30).sum(min_count=20)
@@ -89,7 +118,7 @@ def main():
                  "btc_baslangic": float(C.loc[BASLANGIC, "BTCUSDT"]), "baslangic": str(BASLANGIC.date())}
 
     gunler = [g for g in C.index if g > pd.Timestamp(durum["son_gun"])]
-    satirlar, mesajlar = [], []
+    satirlar, mesajlar, kayma_satirlari = [], [], []
     for g in gunler:
         onceki = g - pd.Timedelta(days=1)
         w = {k: v for k, v in durum["w"].items()}
@@ -120,6 +149,14 @@ def main():
                 maliyet += abs(yeni - eski) * (KOMISYON + KAYMA.get(s, KAYMA_DIGER))
                 if (eski == 0) != (yeni == 0):
                     islemler.append(f"{s[:-4]} {'AL' if yeni > eski else 'SAT'}")
+                # yalnız güncel gün için gerçek defter ölçülebilir (geçmiş günlerin defteri yok)
+                if g == son_kapanmis:
+                    k = kayma_olc(s, "AL" if yeni > eski else "SAT")
+                    if k:
+                        varsayim = KAYMA.get(s, KAYMA_DIGER) * 1e4
+                        kayma_satirlari.append({"tarih": str(g.date()), "olcum_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M"),
+                                                "sembol": s, "yon": "AL" if yeni > eski else "SAT", "varsayim_bp": varsayim,
+                                                **{a: (round(b, 3) if b is not None else None) for a, b in k.items()}})
                 w[s] = yeni
         durum["deger"] *= 1 - maliyet
         durum["w"] = {s: v for s, v in w.items() if v > 1e-9}
@@ -146,6 +183,15 @@ def main():
     if os.path.exists(GUNLUK):
         yeni = pd.concat([pd.read_csv(GUNLUK), yeni], ignore_index=True)
     yeni.to_csv(GUNLUK, index=False)
+    if kayma_satirlari:
+        k = pd.DataFrame(kayma_satirlari)
+        if os.path.exists(KAYMA_CSV):
+            k = pd.concat([pd.read_csv(KAYMA_CSV), k], ignore_index=True)
+        k.to_csv(KAYMA_CSV, index=False)
+        for r in kayma_satirlari:
+            if r.get("kayma_bp_10000") is not None and r["kayma_bp_10000"] > r["varsayim_bp"]:
+                mesajlar.append(f"⚠️ {r['sembol']} {r['yon']}: gerçek defterde 10.000$'lık emir kayması {r['kayma_bp_10000']:.1f} bp, "
+                                f"araştırma varsayımı {r['varsayim_bp']:.0f} bp.")
     json.dump(durum, open(DURUM, "w"), indent=1)
     for m in mesajlar[-3:]:   # birikmiş günlerde en fazla son 3 mesaj
         send_telegram(m)

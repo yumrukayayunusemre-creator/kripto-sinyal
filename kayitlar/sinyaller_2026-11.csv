@@ -2344,3 +2344,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-11-30 14:40,2026-11-30 14:46,CRCLBUSDT,AL,3,50.09,67.8,0.323568,49.6046,51.0607,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,evet,5m
 2026-11-30 14:45,2026-11-30 14:51,MSTRBUSDT,AL,3,81.26,61.8,0.780684,80.089,83.6021,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-11-30 14:45,2026-11-30 14:51,CRCLBUSDT,AL,3,49.78,60.7,0.340456,49.2693,50.8014,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-11-30 14:55,2026-11-30 15:01,XAUTUSDT,AL,3,3645.49,67.4,6.97261,3635.03,3666.41,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m

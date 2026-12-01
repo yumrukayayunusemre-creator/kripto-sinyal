@@ -72,3 +72,12 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-01 02:10,2026-12-01 02:15,TRUMPUSDT,AL,3,0.765,71.2,0.00561589,0.756576,0.781848,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-01 02:10,2026-12-01 02:15,WLDUSDT,AL,4,0.2463,59.7,0.000722425,0.245216,0.248467,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-01 02:10,2026-12-01 02:15,AAVEUSDT,AL,3,95.51,58.2,0.280102,95.0898,96.3503,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi,evet,5m
+2026-12-01 02:15,2026-12-01 02:20,ZECUSDT,AL,4,840.48,66.6,5.59949,832.081,857.278,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-01 02:15,2026-12-01 02:20,HYPEUSDT,AL,4,68.22,66.0,0.312816,67.7508,69.1584,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-01 02:15,2026-12-01 02:20,LTCUSDT,AL,4,44.07,65.5,0.127531,43.8787,44.4526,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-01 02:15,2026-12-01 02:20,MSTRBUSDT,AL,4,84.09,69.4,0.359347,83.551,85.168,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-01 02:15,2026-12-01 02:20,INJUSDT,AL,5,6.105,65.1,0.0271971,6.0642,6.18659,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-01 02:15,2026-12-01 02:20,AAVEUSDT,AL,4,96.48,71.3,0.335095,95.9774,97.4853,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-01 02:15,2026-12-01 02:20,ARBUSDT,AL,3,0.1163,66.9,0.000578996,0.115432,0.118037,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-01 02:15,2026-12-01 02:20,ZROUSDT,AL,3,1.127,65.6,0.0054319,1.11885,1.1433,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-01 02:15,2026-12-01 02:20,2ZUSDT,AL,3,0.01716,68.3,0.000101026,0.0170085,0.0174631,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m

@@ -360,3 +360,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-01 19:40,2026-12-01 19:45,REUSDT,SAT,-3,0.212,45.2,0.000757126,0.213136,0.209729,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
 2026-12-01 20:00,2026-12-01 20:05,BTCUSDT,SAT,-3,60540.9,38.1,103.531,60696.2,60230.3,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü,evet,5m
 2026-12-01 20:05,2026-12-01 20:11,CRCLBUSDT,SAT,-3,49.47,39.7,0.16706,49.7206,48.9688,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
+2026-12-01 20:10,2026-12-01 20:16,CRCLBUSDT,SAT,-3,49.58,44.3,0.167984,49.832,49.076,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,hayır (bekleme süresi),5m

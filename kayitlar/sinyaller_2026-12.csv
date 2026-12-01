@@ -63,3 +63,12 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-01 02:05,2026-12-01 02:11,2ZUSDT,AL,3,0.01692,57.6,8.86451e-05,0.016787,0.0171859,EMA kesişimi | MACD kesişimi | Stochastic RSI,evet,5m
 2026-12-01 02:05,2026-12-01 02:11,FILUSDT,AL,3,0.5253,59.6,0.00170018,0.52275,0.530401,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-01 02:05,2026-12-01 02:11,INTCBUSDT,AL,3,59.52,59.0,0.18484,59.2427,60.0745,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,hayır (bekleme süresi),5m
+2026-12-01 02:10,2026-12-01 02:15,ETHUSDT,AL,3,1669.78,63.7,4.08638,1663.65,1682.04,MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-01 02:10,2026-12-01 02:15,BNBUSDT,AL,3,555.09,59.2,0.844274,553.824,557.623,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-01 02:10,2026-12-01 02:15,NEARUSDT,AL,4,3.16,71.0,0.0166843,3.13497,3.21005,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-01 02:10,2026-12-01 02:15,HYPEUSDT,AL,3,67.69,58.6,0.293802,67.2493,68.5714,EMA kesişimi | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-01 02:10,2026-12-01 02:15,UNIUSDT,AL,4,4.808,60.8,0.0180032,4.781,4.86201,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-01 02:10,2026-12-01 02:15,MSTRBUSDT,AL,3,83.26,59.0,0.321604,82.7776,84.2248,EMA kesişimi | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-01 02:10,2026-12-01 02:15,TRUMPUSDT,AL,3,0.765,71.2,0.00561589,0.756576,0.781848,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-01 02:10,2026-12-01 02:15,WLDUSDT,AL,4,0.2463,59.7,0.000722425,0.245216,0.248467,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-01 02:10,2026-12-01 02:15,AAVEUSDT,AL,3,95.51,58.2,0.280102,95.0898,96.3503,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi,evet,5m

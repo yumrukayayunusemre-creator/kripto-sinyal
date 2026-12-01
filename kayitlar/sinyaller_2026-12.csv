@@ -21,3 +21,7 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-01 01:05,2026-12-01 01:10,SNDKBUSDT,AL,3,90.23,59.6,0.410506,89.6142,91.4615,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
 2026-12-01 01:05,2026-12-01 01:10,SOXSBUSDT,SAT,-3,47.84,42.2,0.329386,48.3341,46.8518,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
 2026-12-01 01:05,2026-12-01 01:10,INTCBUSDT,AL,4,59.46,61.1,0.14093,59.2486,59.8828,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-01 01:10,2026-12-01 01:16,NBISBUSDT,AL,3,96.23,54.3,0.43412,95.5788,97.5324,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
+2026-12-01 01:10,2026-12-01 01:16,SNDKBUSDT,AL,3,90.01,55.5,0.42047,89.3793,91.2714,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,hayır (bekleme süresi),5m
+2026-12-01 01:10,2026-12-01 01:16,SOXSBUSDT,SAT,-3,48.03,45.7,0.333001,48.5295,47.031,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,hayır (bekleme süresi),5m
+2026-12-01 01:10,2026-12-01 01:16,INTCBUSDT,AL,4,59.35,55.9,0.145149,59.1323,59.7854,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m

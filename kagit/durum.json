@@ -1,5 +1,5 @@
 {
- "son_gun": "2026-11-30",
+ "son_gun": "2026-12-01",
  "deger": 1.0,
  "w": {},
  "evren": [
@@ -7,14 +7,14 @@
   "ETHUSDT",
   "SOLUSDT",
   "ZECUSDT",
-  "NEARUSDT",
   "XRPUSDT",
   "BNBUSDT",
-  "SUIUSDT",
-  "DOGEUSDT",
+  "NEARUSDT",
+  "NVDABUSDT",
+  "SOXLBUSDT",
   "PEPEUSDT"
  ],
- "evren_ay": "2026-11",
+ "evren_ay": "2026-12",
  "btc_baslangic": 59612.76,
  "baslangic": "2026-11-30"
 }

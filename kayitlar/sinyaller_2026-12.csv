@@ -631,3 +631,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-02 13:00,2026-12-02 13:05,KORUBUSDT,SAT,-3,7.56,50.3,0.0285198,7.60278,7.47444,RSI dönüşü | Supertrend dönüşü | Stochastic RSI,evet,5m
 2026-12-02 13:00,2026-12-02 13:05,ARBUSDT,SAT,-3,0.117,40.3,0.000433522,0.11765,0.115699,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-02 13:05,2026-12-02 13:10,HBARUSDT,SAT,-5,0.05067,37.3,0.000144118,0.0508862,0.0502376,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-02 13:10,2026-12-02 13:15,HBARUSDT,SAT,-4,0.0507,38.8,0.000143824,0.0509157,0.0502685,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m

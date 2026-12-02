@@ -9396,3 +9396,89 @@ mum_zamani_utc,coin,strateji,yon,fiyat,periyot
 2026-12-02 02:35,SKYUSDT,Bollinger + hacim patlaması,AL,0.05183,5m
 2026-12-02 02:35,SKYUSDT,Stochastic RSI,SAT,0.05183,5m
 2026-12-02 02:35,SKYUSDT,Donchian kırılımı,AL,0.05183,5m
+2026-12-02 02:40,BTCUSDT,Bollinger + hacim patlaması,AL,60019.2,5m
+2026-12-02 02:40,BTCUSDT,Supertrend dönüşü,AL,60019.2,5m
+2026-12-02 02:40,BTCUSDT,Donchian kırılımı,AL,60019.2,5m
+2026-12-02 02:40,ETHUSDT,EMA kesişimi,AL,1669.59,5m
+2026-12-02 02:40,ETHUSDT,Bollinger + hacim patlaması,AL,1669.59,5m
+2026-12-02 02:40,ETHUSDT,Supertrend dönüşü,AL,1669.59,5m
+2026-12-02 02:40,ETHUSDT,Donchian kırılımı,AL,1669.59,5m
+2026-12-02 02:40,ZECUSDT,Bollinger + hacim patlaması,AL,815.4,5m
+2026-12-02 02:40,SOLUSDT,EMA kesişimi,AL,72.66,5m
+2026-12-02 02:40,SOLUSDT,Bollinger + hacim patlaması,AL,72.66,5m
+2026-12-02 02:40,SOLUSDT,Supertrend dönüşü,AL,72.66,5m
+2026-12-02 02:40,SOLUSDT,Donchian kırılımı,AL,72.66,5m
+2026-12-02 02:40,BNBUSDT,EMA kesişimi,AL,568.24,5m
+2026-12-02 02:40,BNBUSDT,Bollinger + hacim patlaması,AL,568.24,5m
+2026-12-02 02:40,BNBUSDT,Supertrend dönüşü,AL,568.24,5m
+2026-12-02 02:40,BNBUSDT,Donchian kırılımı,AL,568.24,5m
+2026-12-02 02:40,NEARUSDT,Bollinger + hacim patlaması,AL,3.134,5m
+2026-12-02 02:40,NEARUSDT,Donchian kırılımı,AL,3.134,5m
+2026-12-02 02:40,XRPUSDT,Supertrend dönüşü,AL,0.9485,5m
+2026-12-02 02:40,HYPEUSDT,Bollinger + hacim patlaması,AL,67.39,5m
+2026-12-02 02:40,TRXUSDT,MACD kesişimi,AL,0.2898,5m
+2026-12-02 02:40,UUSDT,MACD kesişimi,AL,1.0,5m
+2026-12-02 02:40,DOGEUSDT,Donchian kırılımı,AL,0.05904,5m
+2026-12-02 02:40,UNIUSDT,Supertrend dönüşü,AL,4.82,5m
+2026-12-02 02:40,ENAUSDT,EMA kesişimi,AL,0.1055,5m
+2026-12-02 02:40,ENAUSDT,Bollinger + hacim patlaması,AL,0.1055,5m
+2026-12-02 02:40,ENAUSDT,Supertrend dönüşü,AL,0.1055,5m
+2026-12-02 02:40,ENAUSDT,Donchian kırılımı,AL,0.1055,5m
+2026-12-02 02:40,EULUSDT,RSI dönüşü,SAT,1.251,5m
+2026-12-02 02:40,VANAUSDT,Stochastic RSI,SAT,0.729,5m
+2026-12-02 02:40,ADAUSDT,Supertrend dönüşü,AL,0.148,5m
+2026-12-02 02:40,SUIUSDT,EMA kesişimi,AL,0.6692,5m
+2026-12-02 02:40,SUIUSDT,Bollinger + hacim patlaması,AL,0.6692,5m
+2026-12-02 02:40,SUIUSDT,Supertrend dönüşü,AL,0.6692,5m
+2026-12-02 02:40,SUIUSDT,Donchian kırılımı,AL,0.6692,5m
+2026-12-02 02:40,WBTCUSDT,EMA kesişimi,AL,60056.7,5m
+2026-12-02 02:40,WBTCUSDT,Supertrend dönüşü,AL,60056.7,5m
+2026-12-02 02:40,WBTCUSDT,Donchian kırılımı,AL,60056.7,5m
+2026-12-02 02:40,SPCXBUSDT,Stochastic RSI,AL,135.83,5m
+2026-12-02 02:40,GOOGLBUSDT,RSI dönüşü,AL,295.69,5m
+2026-12-02 02:40,LTCUSDT,EMA kesişimi,AL,43.15,5m
+2026-12-02 02:40,LTCUSDT,Bollinger + hacim patlaması,AL,43.15,5m
+2026-12-02 02:40,LTCUSDT,Supertrend dönüşü,AL,43.15,5m
+2026-12-02 02:40,LTCUSDT,Donchian kırılımı,AL,43.15,5m
+2026-12-02 02:40,PUMPUSDT,EMA kesişimi,AL,0.002899,5m
+2026-12-02 02:40,PUMPUSDT,Bollinger + hacim patlaması,AL,0.002899,5m
+2026-12-02 02:40,PUMPUSDT,Supertrend dönüşü,AL,0.002899,5m
+2026-12-02 02:40,PUMPUSDT,Donchian kırılımı,AL,0.002899,5m
+2026-12-02 02:40,TAOUSDT,EMA kesişimi,AL,182.2,5m
+2026-12-02 02:40,TAOUSDT,Bollinger + hacim patlaması,AL,182.2,5m
+2026-12-02 02:40,TAOUSDT,Supertrend dönüşü,AL,182.2,5m
+2026-12-02 02:40,TAOUSDT,Donchian kırılımı,AL,182.2,5m
+2026-12-02 02:40,CRCLBUSDT,Supertrend dönüşü,AL,49.29,5m
+2026-12-02 02:40,XAUTUSDT,MACD kesişimi,AL,3582.5,5m
+2026-12-02 02:40,ARBUSDT,RSI dönüşü,AL,0.1159,5m
+2026-12-02 02:40,ARBUSDT,MACD kesişimi,AL,0.1159,5m
+2026-12-02 02:40,WLDUSDT,Supertrend dönüşü,AL,0.2433,5m
+2026-12-02 02:40,AVAXUSDT,EMA kesişimi,AL,6.501,5m
+2026-12-02 02:40,AVAXUSDT,Supertrend dönüşü,AL,6.501,5m
+2026-12-02 02:40,AVAXUSDT,Donchian kırılımı,AL,6.501,5m
+2026-12-02 02:40,INJUSDT,Supertrend dönüşü,AL,6.028,5m
+2026-12-02 02:40,FETUSDT,Donchian kırılımı,AL,0.1203,5m
+2026-12-02 02:40,AAVEUSDT,EMA kesişimi,AL,97.04,5m
+2026-12-02 02:40,AAVEUSDT,Bollinger + hacim patlaması,AL,97.04,5m
+2026-12-02 02:40,AAVEUSDT,Donchian kırılımı,AL,97.04,5m
+2026-12-02 02:40,NBISBUSDT,RSI dönüşü,AL,99.79,5m
+2026-12-02 02:40,ACEUSDT,Stochastic RSI,AL,0.0887,5m
+2026-12-02 02:40,STRKUSDT,RSI dönüşü,AL,0.02716,5m
+2026-12-02 02:40,XLMUSDT,EMA kesişimi,AL,0.1238,5m
+2026-12-02 02:40,XLMUSDT,Supertrend dönüşü,AL,0.1238,5m
+2026-12-02 02:40,XLMUSDT,Donchian kırılımı,AL,0.1238,5m
+2026-12-02 02:40,ONDOUSDT,EMA kesişimi,AL,0.2809,5m
+2026-12-02 02:40,ONDOUSDT,Supertrend dönüşü,AL,0.2809,5m
+2026-12-02 02:40,ONDOUSDT,Donchian kırılımı,AL,0.2809,5m
+2026-12-02 02:40,ZROUSDT,Bollinger + hacim patlaması,AL,1.111,5m
+2026-12-02 02:40,ZROUSDT,Donchian kırılımı,AL,1.111,5m
+2026-12-02 02:40,OPUSDT,Donchian kırılımı,AL,0.0727,5m
+2026-12-02 02:40,NILUSDT,Supertrend dönüşü,AL,0.04316,5m
+2026-12-02 02:40,SOPHUSDT,Stochastic RSI,SAT,0.00087,5m
+2026-12-02 02:40,牛来USDT,MACD kesişimi,AL,0.0466,5m
+2026-12-02 02:40,ICPUSDT,Bollinger + hacim patlaması,AL,1.953,5m
+2026-12-02 02:40,ICPUSDT,Supertrend dönüşü,AL,1.953,5m
+2026-12-02 02:40,ICPUSDT,Donchian kırılımı,AL,1.953,5m
+2026-12-02 02:40,DOTUSDT,Bollinger + hacim patlaması,AL,0.668,5m
+2026-12-02 02:40,DOTUSDT,Supertrend dönüşü,AL,0.668,5m
+2026-12-02 02:40,DOTUSDT,Donchian kırılımı,AL,0.668,5m

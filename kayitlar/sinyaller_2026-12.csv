@@ -761,3 +761,12 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-02 15:15,2026-12-02 15:21,STRKUSDT,SAT,-4,0.02616,34.2,0.00011935,0.026339,0.025802,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
 2026-12-02 15:15,2026-12-02 15:21,ONDOUSDT,SAT,-3,0.2794,35.3,0.00105376,0.280981,0.276239,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-02 15:15,2026-12-02 15:21,ZROUSDT,SAT,-3,1.063,38.8,0.0058194,1.07173,1.04554,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
+2026-12-02 15:20,2026-12-02 15:25,SOXLBUSDT,SAT,-3,40.45,31.3,0.765291,41.5979,38.1541,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-02 15:20,2026-12-02 15:25,SNDKBUSDT,SAT,-4,86.26,34.0,1.06291,87.8544,83.0713,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-02 15:20,2026-12-02 15:25,SKHYBUSDT,SAT,-3,130.94,38.8,0.913467,132.31,128.2,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-02 15:20,2026-12-02 15:25,MSTRBUSDT,SAT,-3,83.67,45.0,0.608327,84.5825,81.845,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,hayır (bekleme süresi),5m
+2026-12-02 15:20,2026-12-02 15:25,SNXXBUSDT,SAT,-3,1.93,34.2,0.0530619,2.00959,1.77081,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-02 15:20,2026-12-02 15:25,PUMPUSDT,SAT,-3,0.002901,37.1,1.46959e-05,0.00292304,0.00285691,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-02 15:20,2026-12-02 15:25,TQQQBUSDT,SAT,-3,51.38,33.8,0.333562,51.8803,50.3793,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-02 15:20,2026-12-02 15:25,QQQBUSDT,SAT,-3,662.85,33.9,1.31211,664.818,658.914,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-02 15:20,2026-12-02 15:25,STRKUSDT,SAT,-3,0.02619,36.7,0.000121539,0.0263723,0.0258254,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m

@@ -1212,3 +1212,8 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-03 18:10,2026-12-03 18:16,DOTUSDT,SAT,-3,0.637,36.4,0.00484106,0.644262,0.622477,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-03 18:10,2026-12-03 18:16,ONDOUSDT,SAT,-3,0.2627,33.4,0.00178318,0.265375,0.25735,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-03 18:10,2026-12-03 18:16,COINBUSDT,SAT,-3,97.55,36.3,0.698291,98.5974,95.4551,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-03 18:15,2026-12-03 18:21,NVDABUSDT,SAT,-3,149.72,40.6,0.815433,150.943,147.274,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-03 18:15,2026-12-03 18:21,TRXUSDT,SAT,-3,0.2816,26.8,0.000493013,0.28234,0.280121,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-03 18:15,2026-12-03 18:21,DOTUSDT,SAT,-3,0.632,31.6,0.00513813,0.639707,0.616586,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-03 18:15,2026-12-03 18:21,CKBUSDT,SAT,-3,0.00088,28.2,1.78756e-05,0.000906813,0.000826373,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-03 18:15,2026-12-03 18:21,COINBUSDT,SAT,-3,96.56,30.5,0.731984,97.658,94.364,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m

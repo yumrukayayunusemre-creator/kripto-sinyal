@@ -1927,3 +1927,12 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-04 20:20,2026-12-04 20:25,ICPUSDT,SAT,-3,1.676,29.5,0.0141352,1.6972,1.63359,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-04 20:20,2026-12-04 20:25,ONEUSDT,SAT,-3,0.000853,30.4,6.64494e-06,0.000862967,0.000833065,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-04 20:20,2026-12-04 20:25,NIGHTUSDT,SAT,-3,0.04873,36.6,0.000286146,0.0491592,0.0478716,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-04 20:25,2026-12-04 20:31,HYPEUSDT,SAT,-3,61.73,33.1,0.519622,62.5094,60.1711,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-04 20:25,2026-12-04 20:31,ENAUSDT,SAT,-3,0.0929,28.9,0.000874098,0.0942111,0.0902777,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-04 20:25,2026-12-04 20:31,AVAXUSDT,SAT,-3,5.821,26.9,0.0419841,5.88398,5.69505,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-04 20:25,2026-12-04 20:31,CRCLBUSDT,SAT,-3,44.34,36.8,0.240083,44.7001,43.6197,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-04 20:25,2026-12-04 20:31,GRAMUSDT,SAT,-3,0.785,36.7,0.00604868,0.794073,0.766854,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-04 20:25,2026-12-04 20:31,SKHYBUSDT,SAT,-3,132.75,38.2,0.563292,133.595,131.06,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-04 20:25,2026-12-04 20:31,MMTUSDT,SAT,-3,0.1077,36.2,0.00124057,0.109561,0.103978,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-04 20:25,2026-12-04 20:31,ONEUSDT,SAT,-3,0.00085,28.4,6.59887e-06,0.000859898,0.000830203,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-04 20:25,2026-12-04 20:31,NIGHTUSDT,SAT,-3,0.0485,32.7,0.000286421,0.0489296,0.0476407,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m

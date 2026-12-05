@@ -2025,3 +2025,5 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-05 02:40,2026-12-05 02:46,ASTERUSDT,SAT,-3,0.337,37.0,0.00491953,0.344379,0.322241,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,hayır (bekleme süresi),5m
 2026-12-05 02:40,2026-12-05 02:46,COINBUSDT,SAT,-3,86.44,35.6,0.684682,87.467,84.386,MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-05 02:40,2026-12-05 02:46,MORPHOUSDT,SAT,-3,1.365,31.4,0.0175624,1.39134,1.31231,MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-05 02:45,2026-12-05 02:50,COINBUSDT,SAT,-3,86.74,38.9,0.670776,87.7462,84.7277,MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-05 02:45,2026-12-05 02:50,MORPHOUSDT,SAT,-3,1.381,39.0,0.0175937,1.40739,1.32822,MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m

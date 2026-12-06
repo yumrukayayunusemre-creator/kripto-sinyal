@@ -2572,3 +2572,12 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-06 03:05,2026-12-06 03:10,BCHUSDT,AL,3,163.0,72.6,0.878911,161.682,165.637,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-06 03:05,2026-12-06 03:10,DASHUSDT,AL,3,27.82,58.7,0.13084,27.6237,28.2125,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
 2026-12-06 03:05,2026-12-06 03:10,KORUBUSDT,AL,3,7.32,58.9,0.0254333,7.28185,7.3963,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
+2026-12-06 03:10,2026-12-06 03:15,BTCUSDT,AL,3,44066.3,66.0,218.125,43739.1,44720.6,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-06 03:10,2026-12-06 03:15,BNBUSDT,AL,3,438.75,70.1,2.00827,435.738,444.775,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-06 03:10,2026-12-06 03:15,LINKUSDT,AL,3,7.425,61.6,0.0361091,7.37084,7.53333,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-06 03:10,2026-12-06 03:15,AVAXUSDT,AL,3,5.479,64.3,0.0238231,5.44327,5.55047,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-06 03:10,2026-12-06 03:15,MSTRBUSDT,AL,3,58.84,69.7,0.264892,58.4427,59.6347,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-06 03:10,2026-12-06 03:15,GRAMUSDT,AL,4,0.781,61.0,0.00441592,0.774376,0.794248,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-06 03:10,2026-12-06 03:15,KORUBUSDT,AL,3,7.29,52.7,0.0264738,7.25029,7.36942,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,hayır (bekleme süresi),5m
+2026-12-06 03:10,2026-12-06 03:15,DASHUSDT,AL,3,27.8,57.7,0.131494,27.6028,28.1945,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-06 03:10,2026-12-06 03:15,ETCUSDT,AL,3,4.35,60.6,0.0211379,4.31829,4.41341,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi,evet,5m

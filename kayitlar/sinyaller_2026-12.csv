@@ -2804,3 +2804,12 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-06 19:50,2026-12-06 19:56,牛来USDT,AL,3,0.03418,64.3,0.000193758,0.0338894,0.0347613,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-06 19:50,2026-12-06 19:56,TIAUSDT,AL,3,0.2572,62.4,0.000988266,0.255718,0.260165,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-06 19:50,2026-12-06 19:56,ZAMAUSDT,AL,4,0.04726,59.4,0.000123494,0.0470748,0.0476305,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-06 19:55,2026-12-06 20:01,ETHUSDT,AL,3,1450.72,60.0,5.07184,1443.11,1465.94,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-06 19:55,2026-12-06 20:01,SOLUSDT,AL,4,61.97,56.1,0.208636,61.657,62.5959,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-06 19:55,2026-12-06 20:01,LINKUSDT,AL,3,7.567,55.0,0.0227097,7.53294,7.63513,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-06 19:55,2026-12-06 20:01,ADAUSDT,AL,3,0.1293,56.6,0.00040742,0.128689,0.130522,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-06 19:55,2026-12-06 20:01,ARBUSDT,AL,3,0.112,56.3,0.000489499,0.111266,0.113468,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü,hayır (bekleme süresi),5m
+2026-12-06 19:55,2026-12-06 20:01,ONDOUSDT,AL,3,0.2316,57.9,0.000801769,0.230397,0.234005,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-06 19:55,2026-12-06 20:01,DASHUSDT,AL,4,29.43,60.7,0.0924982,29.2913,29.7075,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-06 19:55,2026-12-06 20:01,TIAUSDT,AL,3,0.2568,59.0,0.000960532,0.255359,0.259682,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-06 19:55,2026-12-06 20:01,ZAMAUSDT,AL,3,0.04717,54.6,0.000125387,0.0469819,0.0475462,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m

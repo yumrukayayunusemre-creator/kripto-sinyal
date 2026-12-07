@@ -3043,3 +3043,12 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-07 08:30,2026-12-07 08:35,FILUSDT,AL,3,0.4229,60.9,0.0017361,0.420296,0.428108,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi,evet,5m
 2026-12-07 08:30,2026-12-07 08:35,PENGUUSDT,AL,4,0.003578,61.8,1.29783e-05,0.00355853,0.00361693,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
 2026-12-07 08:30,2026-12-07 08:35,METUSDT,AL,3,0.1629,68.2,0.000848825,0.161627,0.165446,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-07 08:35,2026-12-07 08:40,BTCUSDT,AL,3,48436.9,61.8,185.819,48158.2,48994.4,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-07 08:35,2026-12-07 08:40,XRPUSDT,AL,3,0.8077,76.8,0.00329815,0.802753,0.817594,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-07 08:35,2026-12-07 08:40,UNIUSDT,AL,4,4.097,64.0,0.0150948,4.07436,4.14228,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-07 08:35,2026-12-07 08:40,XPLUSDT,AL,4,0.02432,72.1,0.000180951,0.0240486,0.0248629,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-07 08:35,2026-12-07 08:40,APTUSDT,AL,3,0.3672,59.9,0.00127121,0.365293,0.371014,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-07 08:35,2026-12-07 08:40,FILUSDT,AL,4,0.4236,63.2,0.00178352,0.420925,0.428951,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-07 08:35,2026-12-07 08:40,PROMUSDT,SAT,-4,4.772,37.1,0.115824,4.94574,4.42453,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-07 08:35,2026-12-07 08:40,DOTUSDT,AL,3,0.527,63.5,0.00213552,0.523797,0.533407,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-07 08:35,2026-12-07 08:40,PENGUUSDT,AL,4,0.00359,66.1,1.31227e-05,0.00357032,0.00362937,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m

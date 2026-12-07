@@ -3098,3 +3098,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-07 12:10,2026-12-07 12:15,SOXSBUSDT,AL,4,50.2,62.9,0.411334,49.583,51.434,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-07 12:15,2026-12-07 12:21,SOXLBUSDT,SAT,-4,35.16,36.1,0.357165,35.6957,34.0885,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-07 12:15,2026-12-07 12:21,SOXSBUSDT,AL,4,50.21,63.0,0.407667,49.5985,51.433,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-07 12:20,2026-12-07 12:25,TAOUSDT,SAT,-3,155.1,29.7,0.612618,156.019,153.262,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m

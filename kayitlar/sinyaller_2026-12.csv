@@ -3989,3 +3989,12 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-09 14:40,2026-12-09 14:45,ASTERUSDT,AL,3,0.3984,70.8,0.00165484,0.395918,0.403365,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
 2026-12-09 14:40,2026-12-09 14:45,ARBUSDT,AL,3,0.1029,72.9,0.000568292,0.102048,0.104605,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
 2026-12-09 14:40,2026-12-09 14:45,QNTUSDT,AL,3,121.68,67.8,0.640644,120.719,123.602,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-09 14:45,2026-12-09 14:51,XRPUSDT,AL,3,0.8266,80.0,0.00387454,0.820788,0.838224,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-09 14:45,2026-12-09 14:51,PEPEUSDT,AL,3,3.72e-06,72.0,2.68067e-08,3.67979e-06,3.80042e-06,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-09 14:45,2026-12-09 14:51,TAOUSDT,AL,4,153.5,70.7,0.815886,152.276,155.948,Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-09 14:45,2026-12-09 14:51,PUMPUSDT,AL,3,0.002542,81.4,1.67252e-05,0.00251691,0.00259218,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-09 14:45,2026-12-09 14:51,HBARUSDT,AL,3,0.04907,74.5,0.000211948,0.0487521,0.0497058,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-09 14:45,2026-12-09 14:51,TRUMPUSDT,AL,3,0.763,71.7,0.00510038,0.755349,0.778301,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-09 14:45,2026-12-09 14:51,BCHUSDT,AL,3,192.0,66.0,0.847031,190.729,194.541,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
+2026-12-09 14:45,2026-12-09 14:51,ASTERUSDT,AL,3,0.3987,71.6,0.00164378,0.396234,0.403631,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-09 14:45,2026-12-09 14:51,QNTUSDT,AL,3,122.37,72.3,0.667026,121.369,124.371,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m

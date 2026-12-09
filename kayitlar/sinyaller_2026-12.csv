@@ -4065,3 +4065,12 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-09 20:55,2026-12-09 21:01,SKHYBUSDT,AL,4,133.72,68.1,0.916864,132.345,136.471,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-09 20:55,2026-12-09 21:01,SNXXBUSDT,AL,4,17.63,62.9,0.328558,17.1372,18.6157,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü,evet,5m
 2026-12-09 20:55,2026-12-09 21:01,ICPUSDT,AL,3,1.578,63.4,0.00759258,1.56661,1.60078,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-09 21:00,2026-12-09 21:05,NVDABUSDT,AL,3,132.44,59.9,0.866714,131.14,135.04,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-09 21:00,2026-12-09 21:05,SOXLBUSDT,AL,4,35.95,66.7,0.713461,34.8798,38.0904,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-09 21:00,2026-12-09 21:05,SNDKBUSDT,AL,3,93.8,65.6,1.01111,92.2833,96.8333,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-09 21:00,2026-12-09 21:05,MUBUSDT,AL,5,739.19,66.5,6.29431,729.749,758.073,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-09 21:00,2026-12-09 21:05,SOXSBUSDT,SAT,-4,48.01,32.6,1.11993,49.6899,44.6502,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-09 21:00,2026-12-09 21:05,QQQBUSDT,AL,3,654.75,68.4,2.27173,651.342,661.565,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-09 21:00,2026-12-09 21:05,AEROUSDT,AL,3,0.3297,52.8,0.00231766,0.326224,0.336653,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-09 21:00,2026-12-09 21:05,SKHYBUSDT,AL,3,133.76,68.3,0.901374,132.408,136.464,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-09 21:00,2026-12-09 21:05,SNXXBUSDT,AL,4,17.75,64.4,0.327232,17.2592,18.7317,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m

@@ -4361,3 +4361,11 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-10 14:35,2026-12-10 14:41,TSLABUSDT,AL,3,353.94,63.0,1.22753,352.099,357.623,Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü,evet,5m
 2026-12-10 14:35,2026-12-10 14:41,NMRUSDT,AL,3,7.6,59.0,0.0546563,7.51802,7.76397,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-10 14:35,2026-12-10 14:41,TQQQBUSDT,AL,5,49.28,70.6,0.407676,48.6685,50.503,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-10 14:40,2026-12-10 14:45,SOXLBUSDT,AL,5,36.44,70.8,0.616204,35.5157,38.2886,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-10 14:40,2026-12-10 14:45,SOXSBUSDT,SAT,-5,47.45,30.0,0.786746,48.6301,45.0898,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-10 14:40,2026-12-10 14:45,QQQBUSDT,AL,3,655.4,72.1,1.85778,652.613,660.973,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-10 14:40,2026-12-10 14:45,SKHYBUSDT,AL,3,132.73,70.7,0.71455,131.658,134.874,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-10 14:40,2026-12-10 14:45,INTCBUSDT,AL,3,56.46,59.4,0.316499,55.9853,57.4095,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,hayır (bekleme süresi),5m
+2026-12-10 14:40,2026-12-10 14:45,TSLABUSDT,AL,5,357.01,71.6,1.38485,354.933,361.165,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-10 14:40,2026-12-10 14:45,NBISBUSDT,AL,3,98.4,57.2,0.999356,96.901,101.398,RSI dönüşü | MACD kesişimi | Supertrend dönüşü,hayır (bekleme süresi),5m
+2026-12-10 14:40,2026-12-10 14:45,TQQQBUSDT,AL,3,49.4,71.5,0.422128,48.7668,50.6664,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,hayır (bekleme süresi),5m

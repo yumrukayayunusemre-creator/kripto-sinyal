@@ -4336,3 +4336,12 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-10 14:15,2026-12-10 14:21,MARSCOINUSDT,SAT,-4,0.0374,30.9,0.000298295,0.0378474,0.0365051,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-10 14:20,2026-12-10 14:25,MARSCOINUSDT,SAT,-3,0.0376,37.4,0.000291274,0.0380369,0.0367262,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-10 14:25,2026-12-10 14:31,LINKUSDT,SAT,-3,7.351,36.6,0.0290432,7.39456,7.26387,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-10 14:30,2026-12-10 14:35,SPCXBUSDT,AL,5,140.84,70.8,0.645628,139.872,142.777,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-10 14:30,2026-12-10 14:35,SNDKBUSDT,AL,5,92.86,66.1,0.743391,91.7449,95.0902,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-10 14:30,2026-12-10 14:35,LINKUSDT,SAT,-3,7.364,40.6,0.0313258,7.41099,7.27002,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-10 14:30,2026-12-10 14:35,MUBUSDT,AL,5,748.6,72.2,5.75105,739.973,765.853,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-10 14:30,2026-12-10 14:35,KORUBUSDT,AL,4,7.69,60.6,0.0777526,7.57337,7.92326,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Stochastic RSI,hayır (bekleme süresi),5m
+2026-12-10 14:30,2026-12-10 14:35,MUUBUSDT,AL,4,13.47,71.4,0.207578,13.1586,14.0927,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-10 14:30,2026-12-10 14:35,QQQBUSDT,AL,3,651.04,62.9,1.53985,648.73,655.66,MACD kesişimi | Supertrend dönüşü | Stochastic RSI,evet,5m
+2026-12-10 14:30,2026-12-10 14:35,EWYBUSDT,AL,3,149.07,61.2,0.546914,148.25,150.711,EMA kesişimi | MACD kesişimi | Stochastic RSI,hayır (bekleme süresi),5m
+2026-12-10 14:30,2026-12-10 14:35,SNXXBUSDT,AL,5,17.38,65.1,0.264827,16.9828,18.1745,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m

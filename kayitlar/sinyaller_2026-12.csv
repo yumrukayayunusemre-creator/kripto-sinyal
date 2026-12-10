@@ -4235,3 +4235,5 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-10 09:10,2026-12-10 09:15,IOTXUSDT,AL,3,0.004455,67.5,0.000121241,0.00427314,0.00481872,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-10 09:15,2026-12-10 09:20,SPCXBUSDT,AL,3,138.72,61.8,0.322234,138.237,139.687,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
 2026-12-10 09:15,2026-12-10 09:20,ANTBUSDT,AL,3,119.46,58.6,0.340767,118.949,120.482,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
+2026-12-10 09:20,2026-12-10 09:25,SPCXBUSDT,AL,3,138.77,62.4,0.329217,138.276,139.758,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,hayır (bekleme süresi),5m
+2026-12-10 09:20,2026-12-10 09:25,ANTBUSDT,AL,3,119.59,60.5,0.330713,119.094,120.582,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m

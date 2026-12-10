@@ -4515,3 +4515,13 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-10 22:40,2026-12-10 22:45,NMRUSDT,SAT,-3,7.39,28.8,0.0208212,7.42123,7.32754,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-10 22:40,2026-12-10 22:45,ARBUSDT,SAT,-3,0.0969,28.2,0.000385155,0.0974777,0.0957445,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
 2026-12-10 22:40,2026-12-10 22:45,FILUSDT,SAT,-3,0.386,28.6,0.00141812,0.388127,0.381746,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-10 22:45,2026-12-10 22:50,SOLUSDT,SAT,-3,58.32,29.8,0.180262,58.5904,57.7792,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-10 22:45,2026-12-10 22:50,BNBUSDT,SAT,-3,440.84,37.6,1.02662,442.38,437.76,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-10 22:45,2026-12-10 22:50,TRXUSDT,SAT,-3,0.2693,36.5,0.000243746,0.269666,0.268569,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
+2026-12-10 22:45,2026-12-10 22:50,ENAUSDT,SAT,-3,0.0929,18.7,0.000549778,0.0937247,0.0912507,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-10 22:45,2026-12-10 22:50,LINKUSDT,SAT,-3,7.224,39.5,0.020936,7.2554,7.16119,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
+2026-12-10 22:45,2026-12-10 22:50,CRCLBUSDT,SAT,-3,45.33,33.7,0.139157,45.5387,44.9125,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-10 22:45,2026-12-10 22:50,INJUSDT,SAT,-3,4.951,22.9,0.0177004,4.97755,4.8979,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-10 22:45,2026-12-10 22:50,NOMUSDT,SAT,-3,0.000958,40.1,3.15538e-06,0.000962733,0.000948534,MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-10 22:45,2026-12-10 22:50,QNTUSDT,SAT,-3,115.37,28.2,0.444028,116.036,114.038,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-10 22:45,2026-12-10 22:50,DOTUSDT,SAT,-3,0.533,41.2,0.00183208,0.535748,0.527504,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m

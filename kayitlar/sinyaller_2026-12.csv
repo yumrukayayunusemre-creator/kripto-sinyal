@@ -4728,3 +4728,12 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-11 14:30,2026-12-11 14:35,SNXXBUSDT,SAT,-4,14.56,28.0,0.151205,14.7868,14.1064,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-11 14:30,2026-12-11 14:35,TSLABUSDT,AL,5,351.25,73.8,1.04069,349.689,354.372,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-11 14:30,2026-12-11 14:35,FILUSDT,SAT,-3,0.3893,38.9,0.00146793,0.391502,0.384896,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-11 14:35,2026-12-11 14:41,SPCXBUSDT,SAT,-3,137.72,32.1,0.567455,138.571,136.018,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü,evet,5m
+2026-12-11 14:35,2026-12-11 14:41,ANTBUSDT,SAT,-5,115.08,25.2,0.721854,116.163,112.914,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-11 14:35,2026-12-11 14:41,CRCLBUSDT,SAT,-3,45.06,32.7,0.185121,45.3377,44.5046,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-11 14:35,2026-12-11 14:41,AAVEUSDT,SAT,-3,88.64,34.9,0.379005,89.2085,87.503,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-11 14:35,2026-12-11 14:41,MUBUSDT,AL,3,730.57,53.6,4.4887,723.837,744.036,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-11 14:35,2026-12-11 14:41,ZROUSDT,SAT,-3,0.631,36.8,0.00509211,0.638638,0.615724,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,evet,5m
+2026-12-11 14:35,2026-12-11 14:41,TSLABUSDT,AL,4,347.7,52.4,1.3685,345.647,351.805,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-11 14:35,2026-12-11 14:41,AEROUSDT,SAT,-3,0.327,35.9,0.00151541,0.329273,0.322454,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,evet,5m
+2026-12-11 14:35,2026-12-11 14:41,SKLUSDT,SAT,-3,0.0023,38.5,1.04617e-05,0.00231569,0.00226861,EMA kesişimi | MACD kesişimi | Donchian kırılımı,evet,5m

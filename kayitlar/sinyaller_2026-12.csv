@@ -5374,3 +5374,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-13 12:30,2026-12-13 12:35,HYPEUSDT,AL,3,61.08,62.6,0.14873,60.8569,61.5262,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-13 12:35,2026-12-13 12:40,ENAUSDT,AL,3,0.1001,54.9,0.000345818,0.0995813,0.101137,RSI dönüşü | MACD kesişimi | Supertrend dönüşü,evet,5m
 2026-12-13 12:40,2026-12-13 12:45,NEARUSDT,AL,3,2.52,64.6,0.0075052,2.50874,2.54252,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-13 12:50,2026-12-13 12:55,PEPEUSDT,SAT,-3,3.6e-06,44.3,1.65482e-08,3.62482e-06,3.55036e-06,EMA kesişimi | MACD kesişimi | Stochastic RSI,evet,5m

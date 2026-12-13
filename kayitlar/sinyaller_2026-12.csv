@@ -5299,3 +5299,11 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-13 05:00,2026-12-13 05:05,FETUSDT,AL,4,0.0861,64.9,0.000328431,0.0856074,0.0870853,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-13 05:00,2026-12-13 05:05,XLMUSDT,AL,3,0.1248,65.1,0.000312836,0.124331,0.125739,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-13 05:00,2026-12-13 05:05,SOXLBUSDT,AL,4,35.16,87.8,0.0831448,35.0353,35.4094,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-13 05:05,2026-12-13 05:11,ZECUSDT,AL,4,732.73,73.9,2.89187,728.392,741.406,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-13 05:05,2026-12-13 05:11,PEPEUSDT,AL,3,3.63e-06,66.1,1.79733e-08,3.60304e-06,3.68392e-06,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-13 05:05,2026-12-13 05:11,QNTUSDT,AL,3,120.68,56.2,0.547565,119.859,122.323,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-13 05:05,2026-12-13 05:11,XAUTUSDT,AL,4,3710.15,60.3,0.249145,3709.78,3710.9,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-13 05:05,2026-12-13 05:11,TRUMPUSDT,AL,4,0.744,63.7,0.00234124,0.740488,0.751024,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-13 05:05,2026-12-13 05:11,FETUSDT,AL,4,0.0858,58.4,0.0003264,0.0853104,0.0867792,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-13 05:05,2026-12-13 05:11,XLMUSDT,AL,3,0.1247,62.6,0.000311919,0.124232,0.125636,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-13 05:05,2026-12-13 05:11,CRCLBUSDT,AL,3,46.05,81.5,0.0765364,45.9352,46.2796,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m

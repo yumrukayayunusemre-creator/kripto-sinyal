@@ -5749,3 +5749,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-14 15:50,2026-12-14 15:55,DOGEUSDT,SAT,-3,0.04739,41.5,0.000153611,0.0476204,0.0469292,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-14 15:50,2026-12-14 15:55,LINKUSDT,SAT,-3,7.186,40.3,0.0266841,7.22603,7.10595,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-14 15:55,2026-12-14 16:01,LINKUSDT,SAT,-3,7.191,41.8,0.0257067,7.22956,7.11388,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-14 16:10,2026-12-14 16:16,ALGOUSDT,AL,3,0.0947,66.1,0.000640258,0.0937396,0.0966208,MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m

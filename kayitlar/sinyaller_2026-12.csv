@@ -6157,3 +6157,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-15 17:00,2026-12-15 17:05,XPLUSDT,SAT,-3,0.02327,27.3,0.000154536,0.0235018,0.0228064,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
 2026-12-15 17:05,2026-12-15 17:11,ICPUSDT,SAT,-3,1.393,38.7,0.0058467,1.40177,1.37546,EMA kesişimi | MACD kesişimi | Donchian kırılımı,evet,5m
 2026-12-15 17:15,2026-12-15 17:21,ZECUSDT,SAT,-3,603.15,33.9,4.23672,609.505,590.44,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-15 17:20,2026-12-15 17:25,ZECUSDT,SAT,-3,606.3,40.7,4.23696,612.655,593.589,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m

@@ -6127,3 +6127,12 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-15 14:50,2026-12-15 14:55,INTCBUSDT,SAT,-3,52.33,46.4,0.305426,52.7881,51.4137,MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-15 14:50,2026-12-15 14:55,PENGUUSDT,AL,3,0.003074,60.8,1.34112e-05,0.00305388,0.00311423,EMA kesişimi | MACD kesişimi | Donchian kırılımı,evet,5m
 2026-12-15 14:55,2026-12-15 15:01,INTCBUSDT,SAT,-4,51.8,38.1,0.32361,52.2854,50.8292,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-15 15:00,2026-12-15 15:05,PEPEUSDT,SAT,-3,3.48e-06,36.0,2.5613e-08,3.51842e-06,3.40316e-06,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-15 15:00,2026-12-15 15:05,LINKUSDT,SAT,-4,6.929,42.5,0.0306557,6.97498,6.83703,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-15 15:00,2026-12-15 15:05,ATUSDT,SAT,-3,0.0542,35.2,0.000976342,0.0556645,0.051271,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-15 15:00,2026-12-15 15:05,ICPUSDT,SAT,-3,1.398,37.6,0.00703304,1.40855,1.3769,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-15 15:00,2026-12-15 15:05,INTCBUSDT,SAT,-3,51.9,40.3,0.327637,52.3915,50.9171,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-15 15:00,2026-12-15 15:05,FILUSDT,SAT,-3,0.3743,30.5,0.00210717,0.377461,0.367979,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-15 15:00,2026-12-15 15:05,SAPIENUSDT,SAT,-3,0.04066,36.6,0.000552959,0.0414894,0.0390011,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-15 15:00,2026-12-15 15:05,BCHUSDT,SAT,-3,180.4,37.9,0.690067,181.435,178.33,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-15 15:00,2026-12-15 15:05,PENGUUSDT,SAT,-5,0.003031,40.0,1.47066e-05,0.00305306,0.00298688,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m

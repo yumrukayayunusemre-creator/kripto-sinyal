@@ -6045,3 +6045,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-15 10:30,2026-12-15 10:35,TSLABUSDT,AL,5,371.89,83.2,1.01976,370.36,374.949,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-15 10:35,2026-12-15 10:41,XPLUSDT,SAT,-4,0.02446,39.9,0.000146801,0.0246802,0.0240196,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-15 10:55,2026-12-15 11:01,GRAMUSDT,SAT,-3,0.721,35.8,0.00336053,0.726041,0.710918,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-15 11:00,2026-12-15 11:05,TRXUSDT,AL,3,0.278,69.6,0.000217403,0.277674,0.278652,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m

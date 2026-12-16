@@ -6656,3 +6656,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-16 18:50,2026-12-16 18:55,PENGUUSDT,AL,3,0.003142,71.7,1.69407e-05,0.00311659,0.00319282,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-16 19:30,2026-12-16 19:35,EDENUSDT,AL,3,0.06168,73.0,0.00123753,0.0598237,0.0653926,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,evet,5m
 2026-12-16 19:30,2026-12-16 19:35,币安人生USDT,AL,3,0.4853,65.3,0.00124946,0.483426,0.489048,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü,evet,5m
+2026-12-16 19:35,2026-12-16 19:41,EDENUSDT,AL,3,0.06472,79.5,0.00143771,0.0625634,0.0690331,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,hayır (bekleme süresi),5m

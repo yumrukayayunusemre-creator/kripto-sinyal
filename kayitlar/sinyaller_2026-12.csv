@@ -6571,3 +6571,9 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-16 14:10,2026-12-16 14:15,币安人生USDT,AL,4,0.4796,67.2,0.00125429,0.477719,0.483363,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-16 14:10,2026-12-16 14:15,OPGUSDT,SAT,-3,0.1481,38.7,0.00149047,0.150336,0.143629,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-16 14:10,2026-12-16 14:15,ATUSDT,AL,3,0.0507,70.0,0.000340059,0.0501899,0.0517202,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-16 14:15,2026-12-16 14:21,BNBUSDT,SAT,-3,424.85,31.3,0.961821,426.293,421.965,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-16 14:15,2026-12-16 14:21,NVDABUSDT,AL,3,122.12,63.7,0.315742,121.646,123.067,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-16 14:15,2026-12-16 14:21,SNDKBUSDT,AL,3,86.47,68.0,0.340809,85.9588,87.4924,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-16 14:15,2026-12-16 14:21,EWYBUSDT,AL,3,121.39,65.9,0.195529,121.097,121.977,MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-16 14:15,2026-12-16 14:21,KORUBUSDT,AL,3,5.95,67.1,0.0238951,5.91416,6.02169,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-16 14:15,2026-12-16 14:21,SNXXBUSDT,AL,3,14.85,68.1,0.107515,14.6887,15.1725,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m

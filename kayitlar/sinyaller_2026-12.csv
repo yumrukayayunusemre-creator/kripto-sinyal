@@ -6551,3 +6551,5 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-16 12:35,2026-12-16 12:40,LUMIAUSDT,SAT,-3,0.0432,42.5,0.000808561,0.0444128,0.0407743,RSI dönüşü | MACD kesişimi | Supertrend dönüşü,evet,5m
 2026-12-16 12:45,2026-12-16 12:51,LUMIAUSDT,SAT,-3,0.0414,32.0,0.000982381,0.0428736,0.0384529,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-16 13:05,2026-12-16 13:11,XAUTUSDT,SAT,-5,3636.08,33.0,3.56546,3641.43,3625.38,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-16 13:10,2026-12-16 13:16,XAUTUSDT,SAT,-4,3630.95,27.8,4.15578,3637.18,3618.48,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-16 13:10,2026-12-16 13:16,QNTUSDT,SAT,-3,112.44,38.8,0.358582,112.978,111.364,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,evet,5m

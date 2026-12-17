@@ -6813,3 +6813,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-17 05:40,2026-12-17 05:45,PEPEUSDT,AL,3,3.83e-06,63.5,2.68192e-08,3.78977e-06,3.91046e-06,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
 2026-12-17 05:40,2026-12-17 05:45,AVAXUSDT,AL,3,5.842,67.4,0.0112919,5.82506,5.87588,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-17 05:45,2026-12-17 05:50,PEPEUSDT,AL,3,3.82e-06,60.3,2.70464e-08,3.77943e-06,3.90114e-06,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 05:50,2026-12-17 05:55,FLOKIUSDT,SAT,-4,1.458e-05,31.4,8.62095e-08,1.47093e-05,1.43214e-05,Bollinger + hacim patlaması | MACD kesişimi | Stochastic RSI | Donchian kırılımı,evet,5m

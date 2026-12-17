@@ -6816,3 +6816,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-17 05:50,2026-12-17 05:55,FLOKIUSDT,SAT,-4,1.458e-05,31.4,8.62095e-08,1.47093e-05,1.43214e-05,Bollinger + hacim patlaması | MACD kesişimi | Stochastic RSI | Donchian kırılımı,evet,5m
 2026-12-17 05:55,2026-12-17 06:01,FLOKIUSDT,SAT,-3,1.464e-05,36.7,9.64802e-08,1.47847e-05,1.43506e-05,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-17 06:00,2026-12-17 06:05,CFXUSDT,SAT,-3,0.03155,32.3,0.000130874,0.0317463,0.0311574,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-17 06:05,2026-12-17 06:10,CFXUSDT,SAT,-3,0.03135,26.5,0.00014224,0.0315634,0.0309233,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m

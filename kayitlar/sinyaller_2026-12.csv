@@ -6748,3 +6748,13 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-17 01:10,2026-12-17 01:15,ALGOUSDT,AL,4,0.0972,59.1,0.000389853,0.0966152,0.0983696,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
 2026-12-17 01:15,2026-12-17 01:20,ALGOUSDT,AL,3,0.0973,60.4,0.000390578,0.0967141,0.0984717,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-17 01:30,2026-12-17 01:35,QQQBUSDT,AL,3,641.84,55.9,0.73638,640.735,644.049,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
+2026-12-17 01:35,2026-12-17 01:40,NEARUSDT,AL,4,2.27,65.4,0.00907883,2.25638,2.29724,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-17 01:35,2026-12-17 01:40,NVDABUSDT,AL,4,125.36,60.2,0.365227,124.812,126.456,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-17 01:35,2026-12-17 01:40,ENAUSDT,AL,3,0.1035,69.4,0.000522314,0.102717,0.105067,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-17 01:35,2026-12-17 01:40,HBARUSDT,AL,3,0.04459,65.3,0.00013975,0.0443804,0.0450092,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-17 01:35,2026-12-17 01:40,QQQBUSDT,AL,3,642.53,60.3,0.74021,641.42,644.751,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 01:35,2026-12-17 01:40,INTCBUSDT,AL,3,54.15,58.8,0.136639,53.945,54.5599,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-17 01:35,2026-12-17 01:40,MONUSDT,AL,3,0.007213,61.4,3.41848e-05,0.00716172,0.00731555,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-17 01:35,2026-12-17 01:40,FILUSDT,AL,3,0.397,62.7,0.00152744,0.394709,0.401582,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi,evet,5m
+2026-12-17 01:35,2026-12-17 01:40,PENGUUSDT,AL,3,0.00319,67.0,1.13072e-05,0.00317304,0.00322392,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-17 01:35,2026-12-17 01:40,NBISBUSDT,AL,4,94.09,59.4,0.334193,93.5887,95.0926,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m

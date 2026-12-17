@@ -6952,3 +6952,32 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-17 14:50,2026-12-17 14:55,ONDOUSDT,AL,5,0.2109,74.5,0.000634429,0.209948,0.212803,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-17 14:50,2026-12-17 14:55,XPLUSDT,AL,4,0.02491,70.2,0.000119701,0.0247304,0.0252691,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-17 14:50,2026-12-17 14:55,DOTUSDT,AL,3,0.586,82.3,0.00340088,0.580899,0.596203,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-17 14:55,2026-12-17 15:01,BTCUSDT,AL,5,46006.0,70.7,177.311,45740.1,46538.0,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,ETHUSDT,AL,3,1479.79,79.0,8.09953,1467.64,1504.09,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,SOLUSDT,AL,5,57.79,73.4,0.224458,57.4533,58.4634,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,ZECUSDT,AL,5,679.6,77.8,3.68735,674.069,690.662,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,XRPUSDT,AL,5,0.7727,70.2,0.0029469,0.76828,0.781541,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,BNBUSDT,AL,4,442.6,75.7,1.61704,440.174,447.451,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,PEPEUSDT,AL,5,3.88e-06,63.9,3.10805e-08,3.83338e-06,3.97324e-06,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,NEARUSDT,AL,3,2.338,69.7,0.0102844,2.32257,2.36885,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,TRXUSDT,AL,3,0.2808,76.3,0.000360364,0.280259,0.281881,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,DOGEUSDT,AL,3,0.04677,75.9,0.000188346,0.0464875,0.047335,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,ADAUSDT,AL,4,0.1294,65.1,0.0005535,0.12857,0.131061,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü,evet,5m
+2026-12-17 14:55,2026-12-17 15:01,SPCXBUSDT,AL,3,150.74,62.2,0.690573,149.704,152.812,EMA kesişimi | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,UUSDT,SAT,-4,1.00083,27.2,4.41265e-05,1.0009,1.0007,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-17 14:55,2026-12-17 15:01,SUIUSDT,AL,4,0.5697,75.7,0.00236499,0.566153,0.576795,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,LINKUSDT,AL,3,7.587,71.0,0.0284452,7.54433,7.67234,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,PUMPUSDT,AL,4,0.002547,62.5,1.03875e-05,0.00253142,0.00257816,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,UNIUSDT,AL,4,4.062,76.0,0.0155409,4.03869,4.10862,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,TAOUSDT,AL,5,161.8,65.6,0.706448,160.74,163.919,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,AVAXUSDT,AL,4,6.01,69.4,0.020128,5.97981,6.07038,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,BCHUSDT,AL,4,185.5,65.3,0.615837,184.576,187.348,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,ARBUSDT,AL,3,0.1073,81.8,0.000632532,0.106351,0.109198,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,MONUSDT,AL,3,0.007484,63.5,5.10507e-05,0.00740742,0.00763715,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,FILUSDT,AL,3,0.424,71.3,0.00197047,0.421044,0.429911,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,FLOKIUSDT,AL,4,1.49e-05,67.5,6.2955e-08,1.48056e-05,1.50889e-05,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,ICPUSDT,AL,3,1.471,70.0,0.00677793,1.46083,1.49133,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,QNTUSDT,AL,4,116.16,69.7,0.430879,115.514,117.453,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-17 14:55,2026-12-17 15:01,ONDOUSDT,AL,5,0.2121,79.4,0.000710541,0.211034,0.214232,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-17 14:55,2026-12-17 15:01,ZROUSDT,AL,3,0.661,61.4,0.00261555,0.657077,0.668847,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü,evet,5m
+2026-12-17 14:55,2026-12-17 15:01,XPLUSDT,AL,4,0.02493,70.9,0.000121151,0.0247483,0.0252935,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m

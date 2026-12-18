@@ -7329,3 +7329,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-18 15:40,2026-12-18 15:46,FETUSDT,SAT,-3,0.0881,42.8,0.000439789,0.0887597,0.0867806,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
 2026-12-18 15:45,2026-12-18 15:51,FETUSDT,SAT,-3,0.0885,48.6,0.000444089,0.0891661,0.0871677,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,hayır (bekleme süresi),5m
 2026-12-18 15:45,2026-12-18 15:51,KORUBUSDT,AL,3,6.38,63.1,0.0619862,6.28702,6.56596,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-18 15:50,2026-12-18 15:55,FRAXUSDT,SAT,-3,0.3158,38.5,0.00471113,0.322867,0.301667,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m

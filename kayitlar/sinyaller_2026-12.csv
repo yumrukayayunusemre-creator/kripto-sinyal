@@ -7112,3 +7112,11 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-18 02:15,2026-12-18 02:21,NOTUSDT,SAT,-4,0.000306,37.0,4.83719e-06,0.000313256,0.000291488,Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-18 02:15,2026-12-18 02:21,ONDOUSDT,SAT,-3,0.2081,36.7,0.000574796,0.208962,0.206376,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-18 02:15,2026-12-18 02:21,ZROUSDT,SAT,-5,0.654,36.6,0.00270707,0.658061,0.645879,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-18 02:20,2026-12-18 02:25,HYPEUSDT,SAT,-3,62.5,33.4,0.20908,62.8136,61.8728,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-18 02:20,2026-12-18 02:25,NOTUSDT,SAT,-4,0.000303,34.0,4.84882e-06,0.000310273,0.000288454,Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-18 02:20,2026-12-18 02:25,LINKUSDT,SAT,-3,7.515,35.4,0.0235542,7.55033,7.44434,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-18 02:20,2026-12-18 02:25,AAVEUSDT,SAT,-3,91.91,37.8,0.266473,92.3097,91.1106,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-18 02:20,2026-12-18 02:25,QNTUSDT,SAT,-5,116.07,36.4,0.390652,116.656,114.898,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-18 02:20,2026-12-18 02:25,ICPUSDT,SAT,-4,1.46,35.7,0.00413539,1.4662,1.44759,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-18 02:20,2026-12-18 02:25,ONDOUSDT,SAT,-3,0.2075,32.1,0.000612311,0.208418,0.205663,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-18 02:20,2026-12-18 02:25,ZROUSDT,SAT,-3,0.652,33.8,0.00287085,0.656306,0.643387,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m

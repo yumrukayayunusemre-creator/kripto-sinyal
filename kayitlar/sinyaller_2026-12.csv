@@ -7088,3 +7088,6 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-18 01:25,2026-12-18 01:31,KORUBUSDT,SAT,-3,6.28,37.9,0.0744995,6.39175,6.0565,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
 2026-12-18 01:30,2026-12-18 01:35,NBISBUSDT,SAT,-3,98.32,40.0,0.381186,98.8918,97.1764,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
 2026-12-18 01:55,2026-12-18 02:01,CRCLBUSDT,SAT,-3,43.58,38.2,0.113841,43.7508,43.2385,MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-18 02:00,2026-12-18 02:05,BTCUSDT,SAT,-3,45135.5,40.5,138.727,45343.6,44719.3,EMA kesişimi | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-18 02:00,2026-12-18 02:05,MSTRBUSDT,SAT,-3,56.92,39.9,0.199791,57.2197,56.3206,EMA kesişimi | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-18 02:00,2026-12-18 02:05,CRCLBUSDT,SAT,-3,43.56,37.4,0.116424,43.7346,43.2107,MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m

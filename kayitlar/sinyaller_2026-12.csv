@@ -7276,3 +7276,5 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-18 14:05,2026-12-18 14:10,FLOKIUSDT,SAT,-3,1.538e-05,44.2,1.13501e-07,1.55503e-05,1.50395e-05,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,hayır (bekleme süresi),5m
 2026-12-18 14:20,2026-12-18 14:25,TQQQBUSDT,AL,3,50.96,63.2,0.113283,50.7901,51.2999,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-18 14:20,2026-12-18 14:25,QQQBUSDT,AL,3,665.35,62.2,0.494687,664.608,666.834,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-18 14:25,2026-12-18 14:31,ETHUSDT,AL,3,1439.23,65.5,4.08118,1433.11,1451.47,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-18 14:25,2026-12-18 14:31,NVDABUSDT,AL,4,137.84,70.4,0.535971,137.036,139.448,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m

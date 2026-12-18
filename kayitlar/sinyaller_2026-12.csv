@@ -7082,3 +7082,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-18 00:45,2026-12-18 00:50,UUSDT,AL,3,1.00128,65.2,8.0542e-05,1.00116,1.00152,EMA kesişimi | MACD kesişimi | Donchian kırılımı,evet,5m
 2026-12-18 00:50,2026-12-18 00:55,UUSDT,AL,3,1.0013,66.2,7.76462e-05,1.00118,1.00153,EMA kesişimi | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-18 00:50,2026-12-18 00:55,KORUBUSDT,AL,3,6.59,60.6,0.065689,6.49147,6.78707,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-18 00:55,2026-12-18 01:01,XAUTUSDT,AL,3,3686.22,64.1,2.9652,3681.77,3695.12,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m

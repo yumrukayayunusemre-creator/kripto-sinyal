@@ -7246,3 +7246,7 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-18 12:50,2026-12-18 12:55,LTCUSDT,SAT,-3,40.39,37.2,0.125183,40.5778,40.0145,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-18 12:50,2026-12-18 12:55,CRCLBUSDT,SAT,-3,42.74,39.7,0.0781893,42.8573,42.5054,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-18 12:50,2026-12-18 12:55,ONDOUSDT,SAT,-3,0.2039,38.7,0.000398074,0.204497,0.202706,MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-18 12:55,2026-12-18 13:01,UNIUSDT,SAT,-3,3.996,38.1,0.00706354,4.0066,3.97481,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-18 12:55,2026-12-18 13:01,MSTRBUSDT,SAT,-3,55.62,35.9,0.130914,55.8164,55.2273,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-18 12:55,2026-12-18 13:01,AAVEUSDT,SAT,-3,91.79,33.3,0.184913,92.0674,91.2353,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-18 12:55,2026-12-18 13:01,ONDOUSDT,SAT,-3,0.2039,38.7,0.000405354,0.204508,0.202684,MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m

@@ -7459,3 +7459,22 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-19 00:30,2026-12-19 00:35,ARBUSDT,AL,3,0.1109,74.0,0.000465286,0.110202,0.112296,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-19 00:30,2026-12-19 00:35,SKYUSDT,AL,3,0.04636,65.6,0.000164893,0.0461127,0.0468547,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-19 00:30,2026-12-19 00:35,币安人生USDT,AL,3,0.4819,65.3,0.00106252,0.480306,0.485088,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi,hayır (bekleme süresi),5m
+2026-12-19 00:35,2026-12-19 00:41,BTCUSDT,AL,3,46186.8,66.3,151.767,45959.2,46642.1,Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-19 00:35,2026-12-19 00:41,XRPUSDT,AL,3,0.7806,70.7,0.0025014,0.776848,0.788104,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-19 00:35,2026-12-19 00:41,ZECUSDT,AL,3,689.9,72.0,4.1954,683.607,702.486,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-19 00:35,2026-12-19 00:41,HYPEUSDT,AL,3,66.95,65.3,0.218945,66.6216,67.6068,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-19 00:35,2026-12-19 00:41,TRXUSDT,AL,3,0.2811,47.6,0.000234545,0.280748,0.281804,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-19 00:35,2026-12-19 00:41,FLOKIUSDT,AL,3,1.583e-05,65.2,6.76277e-08,1.57286e-05,1.60329e-05,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-19 00:35,2026-12-19 00:41,MSTRBUSDT,AL,3,60.62,72.1,0.224892,60.2827,61.2947,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-19 00:35,2026-12-19 00:41,PUMPUSDT,AL,4,0.002768,56.7,1.22677e-05,0.0027496,0.0028048,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-19 00:35,2026-12-19 00:41,TRUMPUSDT,AL,5,0.778,61.4,0.00413697,0.771795,0.790411,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-19 00:35,2026-12-19 00:41,HBARUSDT,AL,5,0.04792,61.9,0.000166122,0.0476708,0.0484184,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-19 00:35,2026-12-19 00:41,CRCLBUSDT,AL,3,46.48,70.3,0.106983,46.3195,46.8009,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-19 00:35,2026-12-19 00:41,ONDOUSDT,AL,3,0.2194,66.2,0.000845199,0.218132,0.221936,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-19 00:35,2026-12-19 00:41,XPLUSDT,AL,5,0.02513,54.6,0.000115899,0.0249562,0.0254777,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-19 00:35,2026-12-19 00:41,MUBUSDT,AL,3,805.31,57.1,0.932751,803.911,808.108,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-19 00:35,2026-12-19 00:41,BCHUSDT,AL,3,180.5,66.5,0.630339,179.554,182.391,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-19 00:35,2026-12-19 00:41,SNXXBUSDT,AL,3,16.56,59.3,0.0611747,16.4682,16.7435,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-19 00:35,2026-12-19 00:41,INJUSDT,AL,4,4.936,64.7,0.0182256,4.90866,4.99068,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-19 00:35,2026-12-19 00:41,币安人生USDT,AL,3,0.4809,58.0,0.0011152,0.479227,0.484246,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi,evet,5m
+2026-12-19 00:35,2026-12-19 00:41,ZILUSDT,AL,3,0.000888,50.7,5.24809e-06,0.000880128,0.000903744,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi,hayır (bekleme süresi),5m

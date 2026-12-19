@@ -7523,3 +7523,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-19 05:50,2026-12-19 05:55,AVAXUSDT,AL,3,6.151,57.3,0.0126587,6.13201,6.18898,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi,hayır (bekleme süresi),5m
 2026-12-19 05:50,2026-12-19 05:55,CRCLBUSDT,AL,3,46.97,57.8,0.0772389,46.8541,47.2017,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,hayır (bekleme süresi),5m
 2026-12-19 05:55,2026-12-19 06:01,UUSDT,SAT,-3,1.00071,34.0,3.07824e-05,1.00076,1.00062,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
+2026-12-19 06:00,2026-12-19 06:05,UUSDT,SAT,-3,1.00073,39.5,3.14408e-05,1.00078,1.00064,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,hayır (bekleme süresi),5m

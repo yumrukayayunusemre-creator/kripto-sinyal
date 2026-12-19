@@ -7533,3 +7533,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-19 06:55,2026-12-19 07:01,币安人生USDT,AL,4,0.4938,83.8,0.00179804,0.491103,0.499194,Bollinger + hacim patlaması | MACD kesişimi | Stochastic RSI | Donchian kırılımı,evet,5m
 2026-12-19 07:00,2026-12-19 07:05,STRKUSDT,AL,3,0.04666,63.0,0.000399224,0.0460612,0.0478577,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
 2026-12-19 07:00,2026-12-19 07:05,币安人生USDT,AL,3,0.4937,83.3,0.00201247,0.490681,0.499737,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-19 07:05,2026-12-19 07:11,SUIUSDT,AL,3,0.6158,65.3,0.00167419,0.613289,0.620823,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m

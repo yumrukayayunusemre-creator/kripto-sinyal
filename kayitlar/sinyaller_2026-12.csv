@@ -7528,3 +7528,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-19 06:10,2026-12-19 06:16,ENAUSDT,AL,3,0.1237,72.5,0.000512431,0.122931,0.125237,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-19 06:20,2026-12-19 06:25,FRAXUSDT,SAT,-3,0.2967,32.5,0.00405112,0.302777,0.284547,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-19 06:25,2026-12-19 06:31,FRAXUSDT,SAT,-3,0.2953,31.1,0.00394747,0.301221,0.283458,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-19 06:30,2026-12-19 06:35,MUBUSDT,AL,4,806.15,59.9,0.391448,805.563,807.324,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m

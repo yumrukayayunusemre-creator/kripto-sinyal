@@ -7705,3 +7705,12 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-19 20:40,2026-12-19 20:45,ANTBUSDT,AL,3,154.74,71.6,0.238953,154.382,155.457,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-19 20:45,2026-12-19 20:51,ZECUSDT,AL,3,678.3,66.6,2.09844,675.152,684.595,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
 2026-12-19 20:50,2026-12-19 20:55,PUMPUSDT,AL,3,0.0029,62.6,9.50855e-06,0.00288574,0.00292853,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
+2026-12-19 21:05,2026-12-19 21:10,ETHUSDT,AL,3,1560.29,74.2,3.53789,1554.98,1570.9,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-19 21:05,2026-12-19 21:10,XRPUSDT,AL,3,0.7945,66.7,0.00153831,0.792193,0.799115,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,evet,5m
+2026-12-19 21:05,2026-12-19 21:10,NEARUSDT,AL,3,2.413,71.1,0.00906501,2.3994,2.4402,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-19 21:05,2026-12-19 21:10,DOGEUSDT,AL,4,0.04996,65.2,0.000118723,0.0497819,0.0503162,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-19 21:05,2026-12-19 21:10,WLDUSDT,AL,3,0.263,64.0,0.00130119,0.261048,0.266904,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-19 21:05,2026-12-19 21:10,SUIUSDT,AL,3,0.6061,68.2,0.0015158,0.603826,0.610647,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-19 21:05,2026-12-19 21:10,TAOUSDT,AL,3,178.9,67.1,0.590843,178.014,180.673,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-19 21:05,2026-12-19 21:10,MARSCOINUSDT,AL,4,0.0426,68.4,0.000170871,0.0423437,0.0431126,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-19 21:05,2026-12-19 21:10,ONDOUSDT,AL,3,0.2226,71.2,0.000495317,0.221857,0.224086,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m

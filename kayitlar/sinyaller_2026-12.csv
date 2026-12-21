@@ -8028,3 +8028,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-21 01:45,2026-12-21 01:51,GOOGLBUSDT,AL,3,286.96,70.3,0.426638,286.32,288.24,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,evet,5m
 2026-12-21 01:50,2026-12-21 01:56,VETUSDT,AL,3,0.004637,57.7,2.68686e-05,0.0045967,0.00471761,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
 2026-12-21 01:50,2026-12-21 01:56,ANTBUSDT,AL,3,152.07,63.0,0.517909,151.293,153.624,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,evet,5m
+2026-12-21 01:55,2026-12-21 02:01,ANTBUSDT,AL,3,152.22,64.3,0.510915,151.454,153.753,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,hayır (bekleme süresi),5m

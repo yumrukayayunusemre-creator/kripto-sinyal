@@ -8415,3 +8415,12 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-22 04:55,2026-12-22 05:01,GOOGLBUSDT,AL,3,292.11,56.7,0.233807,291.759,292.811,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
 2026-12-22 05:00,2026-12-22 05:05,SUIUSDT,SAT,-3,0.5587,39.9,0.00129977,0.56065,0.554801,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-22 05:00,2026-12-22 05:05,ARBUSDT,SAT,-3,0.1031,38.1,0.000303273,0.103555,0.10219,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-22 05:20,2026-12-22 05:25,SOLUSDT,SAT,-3,57.41,31.6,0.159953,57.6499,56.9301,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-22 05:20,2026-12-22 05:25,XRPUSDT,SAT,-3,0.7489,23.9,0.00160807,0.751312,0.744076,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-22 05:20,2026-12-22 05:25,BNBUSDT,SAT,-3,441.9,28.4,0.867037,443.201,439.299,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-22 05:20,2026-12-22 05:25,PEPEUSDT,SAT,-3,3.88e-06,27.1,1.67919e-08,3.90519e-06,3.82962e-06,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-22 05:20,2026-12-22 05:25,LTCUSDT,SAT,-3,41.66,36.2,0.109763,41.8246,41.3307,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-22 05:20,2026-12-22 05:25,SPCXBUSDT,SAT,-3,153.53,33.9,0.134344,153.732,153.127,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-22 05:20,2026-12-22 05:25,TAOUSDT,SAT,-3,166.0,27.7,0.464682,166.697,164.606,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-22 05:20,2026-12-22 05:25,GRAMUSDT,SAT,-3,0.716,39.3,0.00233717,0.719506,0.708988,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-22 05:20,2026-12-22 05:25,XLMUSDT,SAT,-4,0.1115,36.8,0.00025968,0.11189,0.110721,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m

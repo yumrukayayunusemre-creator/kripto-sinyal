@@ -8449,3 +8449,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-22 07:00,2026-12-22 07:05,MUBUSDT,SAT,-3,774.81,27.7,1.32261,776.794,770.842,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
 2026-12-22 07:05,2026-12-22 07:11,ANTBUSDT,AL,3,147.86,69.2,0.324762,147.373,148.834,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,evet,5m
 2026-12-22 07:05,2026-12-22 07:11,SPCXBUSDT,SAT,-4,152.88,26.7,0.200927,153.181,152.277,Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-22 07:15,2026-12-22 07:20,EDENUSDT,SAT,-3,0.06103,36.1,0.00060031,0.0619305,0.0592291,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m

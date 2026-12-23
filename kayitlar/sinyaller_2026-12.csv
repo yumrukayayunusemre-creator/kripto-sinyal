@@ -8941,3 +8941,12 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-23 22:00,2026-12-23 22:05,ASTERUSDT,AL,4,0.4035,67.0,0.000878295,0.402183,0.406135,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-23 22:00,2026-12-23 22:05,MIRAUSDT,AL,3,0.02601,65.0,8.56296e-05,0.0258816,0.0262669,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi,evet,5m
 2026-12-23 22:00,2026-12-23 22:05,BCHUSDT,AL,3,182.9,60.0,0.427131,182.259,184.181,MACD kesişimi | Supertrend dönüşü | Stochastic RSI,evet,5m
+2026-12-23 22:05,2026-12-23 22:10,BTCUSDT,AL,3,47185.3,58.8,105.459,47027.1,47501.7,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
+2026-12-23 22:05,2026-12-23 22:10,ETHUSDT,AL,4,1532.65,70.3,4.07408,1526.54,1544.87,Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-23 22:05,2026-12-23 22:10,XRPUSDT,AL,5,0.7748,61.5,0.0019084,0.771937,0.780525,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-23 22:05,2026-12-23 22:10,BNBUSDT,AL,3,455.4,63.9,0.845233,454.132,457.936,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,hayır (bekleme süresi),5m
+2026-12-23 22:05,2026-12-23 22:10,DOGEUSDT,AL,3,0.04976,65.3,0.00013823,0.0495527,0.0501747,MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-23 22:05,2026-12-23 22:10,ADAUSDT,AL,3,0.1275,61.7,0.000384141,0.126924,0.128652,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
+2026-12-23 22:05,2026-12-23 22:10,USDSUSDT,AL,4,1.0009,58.8,3.01499e-05,1.00085,1.00099,EMA kesişimi | MACD kesişimi | Supertrend dönüşü | Stochastic RSI,hayır (bekleme süresi),5m
+2026-12-23 22:05,2026-12-23 22:10,ASTERUSDT,AL,4,0.4038,68.4,0.000872703,0.402491,0.406418,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-23 22:05,2026-12-23 22:10,MIRAUSDT,AL,3,0.02599,63.1,8.59417e-05,0.0258611,0.0262478,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi,hayır (bekleme süresi),5m

@@ -8900,3 +8900,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-23 19:40,2026-12-23 19:46,SKYUSDT,AL,5,0.0448,74.5,0.000349928,0.0442751,0.0458498,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-23 19:45,2026-12-23 19:50,SKYUSDT,AL,5,0.04505,78.3,0.000379219,0.0444812,0.0461877,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-23 19:45,2026-12-23 19:50,ZROUSDT,AL,3,0.627,64.3,0.00336158,0.621958,0.637085,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-23 19:50,2026-12-23 19:56,ZROUSDT,AL,3,0.625,60.2,0.00340718,0.619889,0.635222,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m

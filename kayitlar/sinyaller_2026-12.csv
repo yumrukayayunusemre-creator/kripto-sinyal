@@ -9128,3 +9128,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-24 10:00,2026-12-24 10:05,PUMPUSDT,AL,3,0.003041,75.1,2.72514e-05,0.00300012,0.00312275,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
 2026-12-24 10:05,2026-12-24 10:10,PUMPUSDT,AL,3,0.003054,76.7,2.73763e-05,0.00301294,0.00313613,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-24 10:40,2026-12-24 10:46,TRUMPUSDT,AL,3,0.77,62.3,0.0022666,0.7666,0.7768,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-24 10:45,2026-12-24 10:51,TRUMPUSDT,AL,3,0.769,58.2,0.00224756,0.765629,0.775743,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m

@@ -9044,3 +9044,11 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-24 05:10,2026-12-24 05:16,ALGOUSDT,SAT,-4,0.1072,45.8,0.000205431,0.107508,0.106584,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü,hayır (bekleme süresi),5m
 2026-12-24 05:15,2026-12-24 05:20,NVDABUSDT,AL,3,140.39,58.6,0.175541,140.127,140.917,EMA kesişimi | MACD kesişimi | Donchian kırılımı,evet,5m
 2026-12-24 05:15,2026-12-24 05:20,ALGOUSDT,AL,5,0.1095,75.8,0.000376472,0.108935,0.110629,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-24 05:20,2026-12-24 05:25,NVDABUSDT,AL,4,140.69,66.0,0.190859,140.404,141.263,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-24 05:20,2026-12-24 05:25,SOXLBUSDT,AL,4,39.66,60.3,0.166153,39.4108,40.1585,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-24 05:20,2026-12-24 05:25,ADAUSDT,AL,3,0.1279,58.7,0.000243327,0.127535,0.12863,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi,evet,5m
+2026-12-24 05:20,2026-12-24 05:25,UNIUSDT,AL,5,4.405,59.5,0.010882,4.38868,4.43765,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-24 05:20,2026-12-24 05:25,SPCXBUSDT,AL,3,156.07,59.4,0.152213,155.842,156.527,EMA kesişimi | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-24 05:20,2026-12-24 05:25,SOXSBUSDT,SAT,-5,36.32,39.9,0.142276,36.5334,35.8932,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-24 05:20,2026-12-24 05:25,ALGOUSDT,AL,5,0.1095,75.8,0.000399581,0.108901,0.110699,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-24 05:20,2026-12-24 05:25,KORUBUSDT,AL,3,6.7,60.2,0.0370313,6.64445,6.81109,MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m

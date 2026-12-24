@@ -9199,3 +9199,13 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-24 14:50,2026-12-24 14:56,AVAXUSDT,AL,4,5.987,62.1,0.0154189,5.96387,6.03326,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü,evet,5m
 2026-12-24 14:50,2026-12-24 14:56,BCHUSDT,AL,3,185.8,72.1,0.507181,185.039,187.322,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
 2026-12-24 14:50,2026-12-24 14:56,QNTUSDT,AL,3,120.88,58.1,0.415327,120.257,122.126,MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-24 14:55,2026-12-24 15:01,BNBUSDT,AL,4,465.8,63.9,1.15386,464.069,469.262,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü,evet,5m
+2026-12-24 14:55,2026-12-24 15:01,DOGEUSDT,AL,4,0.05064,65.5,0.000161672,0.0503975,0.051125,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-24 14:55,2026-12-24 15:01,PUMPUSDT,AL,3,0.003007,57.3,1.86444e-05,0.00297903,0.00306293,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-24 14:55,2026-12-24 15:01,ADAUSDT,AL,3,0.1315,62.1,0.000476836,0.130785,0.132931,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
+2026-12-24 14:55,2026-12-24 15:01,SUIUSDT,AL,5,0.5836,63.2,0.00195518,0.580667,0.589466,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-24 14:55,2026-12-24 15:01,TAOUSDT,AL,4,171.2,65.7,0.620549,170.269,173.062,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-24 14:55,2026-12-24 15:01,LINKUSDT,AL,3,7.931,62.0,0.023353,7.89597,8.00106,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,hayır (bekleme süresi),5m
+2026-12-24 14:55,2026-12-24 15:01,ONDOUSDT,AL,3,0.1652,57.1,0.000654177,0.164219,0.167163,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-24 14:55,2026-12-24 15:01,AVAXUSDT,AL,4,5.99,63.2,0.0155319,5.9667,6.0366,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü,hayır (bekleme süresi),5m
+2026-12-24 14:55,2026-12-24 15:01,QNTUSDT,AL,3,120.89,58.2,0.409233,120.276,122.118,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m

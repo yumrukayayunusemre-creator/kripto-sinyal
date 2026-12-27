@@ -202206,3 +202206,20 @@ mum_zamani_utc,coin,strateji,yon,fiyat,periyot
 2026-12-27 07:05,AAVEUSDT,RSI dönüşü,SAT,95.54,5m
 2026-12-27 07:05,VANAUSDT,Stochastic RSI,SAT,0.636,5m
 2026-12-27 07:05,MONUSDT,MACD kesişimi,SAT,0.008828,5m
+2026-12-27 07:10,BTCUSDT,Bollinger + hacim patlaması,AL,49539.8,5m
+2026-12-27 07:10,BTCUSDT,Donchian kırılımı,AL,49539.8,5m
+2026-12-27 07:10,ETHUSDT,Bollinger + hacim patlaması,AL,1587.36,5m
+2026-12-27 07:10,SOLUSDT,Bollinger + hacim patlaması,AL,60.25,5m
+2026-12-27 07:10,XRPUSDT,Bollinger + hacim patlaması,AL,0.8063,5m
+2026-12-27 07:10,XRPUSDT,Stochastic RSI,SAT,0.8063,5m
+2026-12-27 07:10,XRPUSDT,Donchian kırılımı,AL,0.8063,5m
+2026-12-27 07:10,HOMEUSDT,EMA kesişimi,AL,0.00765,5m
+2026-12-27 07:10,HOMEUSDT,Bollinger + hacim patlaması,AL,0.00765,5m
+2026-12-27 07:10,HOMEUSDT,Supertrend dönüşü,AL,0.00765,5m
+2026-12-27 07:10,HOMEUSDT,Donchian kırılımı,AL,0.00765,5m
+2026-12-27 07:10,INJUSDT,Donchian kırılımı,AL,5.21,5m
+2026-12-27 07:10,LINKUSDT,Bollinger + hacim patlaması,AL,7.824,5m
+2026-12-27 07:10,CATIUSDT,MACD kesişimi,SAT,0.04466,5m
+2026-12-27 07:10,VANAUSDT,Donchian kırılımı,AL,0.638,5m
+2026-12-27 07:10,MONUSDT,MACD kesişimi,AL,0.008858,5m
+2026-12-27 07:10,PUMPUSDT,Stochastic RSI,SAT,0.003125,5m

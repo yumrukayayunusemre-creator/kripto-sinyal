@@ -10080,3 +10080,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-27 14:10,2026-12-27 14:15,ZECUSDT,AL,3,808.4,60.9,2.90884,804.037,817.127,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-27 14:10,2026-12-27 14:15,HYPEUSDT,AL,3,69.4,64.0,0.143663,69.1845,69.831,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-27 14:10,2026-12-27 14:15,SOXLBUSDT,AL,3,38.42,64.0,0.050343,38.3445,38.571,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
+2026-12-27 14:15,2026-12-27 14:20,SOXLBUSDT,AL,3,38.4,61.2,0.0503185,38.3245,38.551,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,hayır (bekleme süresi),5m

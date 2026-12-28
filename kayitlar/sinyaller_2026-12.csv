@@ -10397,3 +10397,12 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-28 20:50,2026-12-28 20:55,SUIUSDT,SAT,-5,0.5439,36.2,0.00132988,0.545895,0.53991,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-28 20:50,2026-12-28 20:55,ADAUSDT,SAT,-4,0.1218,36.7,0.000337278,0.122306,0.120788,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-28 20:50,2026-12-28 20:55,INJUSDT,SAT,-3,4.866,39.4,0.0122185,4.88433,4.82934,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
+2026-12-28 20:55,2026-12-28 21:00,SOXLBUSDT,AL,3,39.7,71.0,0.283592,39.2746,40.5508,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-28 20:55,2026-12-28 21:00,UUSDT,SAT,-3,1.00057,39.8,2.63945e-05,1.00061,1.00049,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,hayır (bekleme süresi),5m
+2026-12-28 20:55,2026-12-28 21:00,DOGEUSDT,SAT,-3,0.04694,42.4,0.000112697,0.047109,0.0466019,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-28 20:55,2026-12-28 21:00,SNDKBUSDT,AL,3,87.73,60.0,0.330732,87.2339,88.7222,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-28 20:55,2026-12-28 21:00,SUIUSDT,SAT,-5,0.5441,37.4,0.00143488,0.546252,0.539795,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-28 20:55,2026-12-28 21:00,ADAUSDT,SAT,-4,0.122,40.8,0.000341758,0.122513,0.120975,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-28 20:55,2026-12-28 21:00,SOXSBUSDT,SAT,-3,36.24,27.8,0.250722,36.6161,35.4878,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-28 20:55,2026-12-28 21:00,KORUBUSDT,AL,3,6.34,66.9,0.0196179,6.31057,6.39885,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-28 20:55,2026-12-28 21:00,MUBUSDT,AL,3,746.33,61.3,1.67875,743.812,751.366,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m

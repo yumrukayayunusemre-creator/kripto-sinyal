@@ -10471,3 +10471,13 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-29 02:25,2026-12-29 02:31,SOXSBUSDT,SAT,-4,36.03,40.3,0.236466,36.3847,35.3206,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-29 02:25,2026-12-29 02:31,ONDOUSDT,AL,3,0.1501,66.2,0.000620214,0.14917,0.151961,MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2026-12-29 02:25,2026-12-29 02:31,QNTUSDT,AL,4,119.15,68.3,0.438708,118.492,120.466,Bollinger + hacim patlaması | MACD kesişimi | Stochastic RSI | Donchian kırılımı,evet,5m
+2026-12-29 02:30,2026-12-29 02:36,SOLUSDT,AL,3,60.26,65.9,0.147207,60.0392,60.7016,EMA kesişimi | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-29 02:30,2026-12-29 02:36,BNBUSDT,AL,3,463.2,63.6,0.866509,461.9,465.8,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
+2026-12-29 02:30,2026-12-29 02:36,DOGEUSDT,AL,3,0.04755,63.2,0.000124341,0.0473635,0.047923,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
+2026-12-29 02:30,2026-12-29 02:36,STRKUSDT,AL,3,0.05553,66.5,0.000356252,0.0549956,0.0565988,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
+2026-12-29 02:30,2026-12-29 02:36,LINKUSDT,AL,3,7.602,66.1,0.0225758,7.56814,7.66973,EMA kesişimi | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-29 02:30,2026-12-29 02:36,SOXSBUSDT,SAT,-4,36.24,46.1,0.23529,36.5929,35.5341,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-29 02:30,2026-12-29 02:36,XLMUSDT,AL,3,0.1121,63.8,0.000353998,0.111569,0.113162,EMA kesişimi | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-29 02:30,2026-12-29 02:36,ONDOUSDT,AL,3,0.1505,68.9,0.00061877,0.149572,0.152356,MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-29 02:30,2026-12-29 02:36,QNTUSDT,AL,3,119.71,73.2,0.465943,119.011,121.108,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-29 02:30,2026-12-29 02:36,GOOGLBUSDT,AL,3,290.33,58.8,0.147646,290.109,290.773,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m

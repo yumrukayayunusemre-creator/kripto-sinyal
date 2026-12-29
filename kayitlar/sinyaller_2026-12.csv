@@ -10486,3 +10486,5 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-29 02:35,2026-12-29 02:40,LINKUSDT,AL,3,7.572,56.1,0.0235347,7.5367,7.6426,EMA kesişimi | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-29 02:35,2026-12-29 02:40,CRCLBUSDT,AL,3,46.52,53.3,0.102713,46.3659,46.8281,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
 2026-12-29 02:35,2026-12-29 02:40,XLMUSDT,AL,3,0.1119,59.2,0.000364426,0.111353,0.112993,EMA kesişimi | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-29 02:40,2026-12-29 02:46,XAUTUSDT,AL,3,3597.4,57.6,4.23941,3591.04,3610.12,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
+2026-12-29 02:40,2026-12-29 02:46,ALGOUSDT,AL,3,0.1102,72.2,0.000565939,0.109351,0.111898,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m

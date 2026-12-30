@@ -11033,3 +11033,12 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-30 14:15,2026-12-30 14:20,SAGAUSDT,SAT,-3,0.01069,31.6,4.6098e-05,0.0107591,0.0105517,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-30 14:15,2026-12-30 14:20,ARBUSDT,AL,3,0.0984,66.2,0.000363626,0.0978546,0.0994909,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-30 14:15,2026-12-30 14:20,AVAXUSDT,AL,3,5.668,73.2,0.0111244,5.65131,5.70137,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-30 14:20,2026-12-30 14:25,ETHUSDT,AL,3,1593.06,77.9,3.57397,1587.7,1603.78,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-30 14:20,2026-12-30 14:25,XRPUSDT,AL,4,0.7587,66.0,0.00143557,0.756547,0.763007,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-30 14:20,2026-12-30 14:25,BNBUSDT,AL,3,461.6,61.3,0.653679,460.619,463.561,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-30 14:20,2026-12-30 14:25,DOGEUSDT,AL,3,0.04708,62.8,0.000105991,0.046921,0.047398,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-30 14:20,2026-12-30 14:25,WLDUSDT,AL,3,0.2556,65.3,0.00104323,0.254035,0.25873,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-30 14:20,2026-12-30 14:25,LTCUSDT,AL,3,40.16,68.0,0.0957417,40.0164,40.4472,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-30 14:20,2026-12-30 14:25,LINKUSDT,AL,4,7.605,70.5,0.0198955,7.57516,7.66469,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-30 14:20,2026-12-30 14:25,ARBUSDT,AL,3,0.098,58.0,0.000366224,0.0974507,0.0990987,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2026-12-30 14:20,2026-12-30 14:25,AVAXUSDT,AL,3,5.666,71.4,0.0111155,5.64933,5.69935,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m

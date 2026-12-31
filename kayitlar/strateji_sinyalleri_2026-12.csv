@@ -224014,3 +224014,61 @@ mum_zamani_utc,coin,strateji,yon,fiyat,periyot
 2026-12-31 00:20,TRUMPUSDT,Stochastic RSI,AL,0.77,5m
 2026-12-31 00:20,SAGAUSDT,Bollinger + hacim patlaması,AL,0.01068,5m
 2026-12-31 00:20,SAGAUSDT,Donchian kırılımı,AL,0.01068,5m
+2026-12-31 00:25,NEARUSDT,MACD kesişimi,AL,2.573,5m
+2026-12-31 00:25,TAOUSDT,MACD kesişimi,AL,158.5,5m
+2026-12-31 00:25,STRKUSDT,Bollinger + hacim patlaması,AL,0.07636,5m
+2026-12-31 00:25,STRKUSDT,Donchian kırılımı,AL,0.07636,5m
+2026-12-31 00:25,ENAUSDT,Donchian kırılımı,AL,0.13,5m
+2026-12-31 00:25,REDUSDT,EMA kesişimi,SAT,0.11696,5m
+2026-12-31 00:25,REDUSDT,Bollinger + hacim patlaması,SAT,0.11696,5m
+2026-12-31 00:25,REDUSDT,MACD kesişimi,SAT,0.11696,5m
+2026-12-31 00:25,SOXLBUSDT,MACD kesişimi,AL,35.27,5m
+2026-12-31 00:25,UNIUSDT,Donchian kırılımı,AL,4.97,5m
+2026-12-31 00:25,SUIUSDT,Bollinger + hacim patlaması,AL,0.5617,5m
+2026-12-31 00:25,PEPEUSDT,Bollinger + hacim patlaması,AL,4.06e-06,5m
+2026-12-31 00:25,PEPEUSDT,Donchian kırılımı,AL,4.06e-06,5m
+2026-12-31 00:25,TRXUSDT,MACD kesişimi,AL,0.2867,5m
+2026-12-31 00:25,ADAUSDT,Bollinger + hacim patlaması,AL,0.128,5m
+2026-12-31 00:25,ADAUSDT,Donchian kırılımı,AL,0.128,5m
+2026-12-31 00:25,DASHUSDT,MACD kesişimi,AL,34.82,5m
+2026-12-31 00:25,LTCUSDT,Bollinger + hacim patlaması,AL,40.49,5m
+2026-12-31 00:25,AAVEUSDT,Bollinger + hacim patlaması,AL,98.57,5m
+2026-12-31 00:25,AAVEUSDT,MACD kesişimi,AL,98.57,5m
+2026-12-31 00:25,AAVEUSDT,Donchian kırılımı,AL,98.57,5m
+2026-12-31 00:25,SPCXBUSDT,EMA kesişimi,AL,150.74,5m
+2026-12-31 00:25,ARKMUSDT,Donchian kırılımı,AL,0.0728,5m
+2026-12-31 00:25,INJUSDT,Bollinger + hacim patlaması,AL,5.183,5m
+2026-12-31 00:25,INJUSDT,Donchian kırılımı,AL,5.183,5m
+2026-12-31 00:25,HBARUSDT,Bollinger + hacim patlaması,AL,0.04542,5m
+2026-12-31 00:25,HBARUSDT,MACD kesişimi,AL,0.04542,5m
+2026-12-31 00:25,HBARUSDT,Donchian kırılımı,AL,0.04542,5m
+2026-12-31 00:25,ARBUSDT,Bollinger + hacim patlaması,AL,0.0988,5m
+2026-12-31 00:25,ARBUSDT,MACD kesişimi,AL,0.0988,5m
+2026-12-31 00:25,ARBUSDT,Donchian kırılımı,AL,0.0988,5m
+2026-12-31 00:25,XPLUSDT,MACD kesişimi,AL,0.02539,5m
+2026-12-31 00:25,XPLUSDT,Donchian kırılımı,AL,0.02539,5m
+2026-12-31 00:25,FETUSDT,Donchian kırılımı,AL,0.0739,5m
+2026-12-31 00:25,GRAMUSDT,EMA kesişimi,AL,0.692,5m
+2026-12-31 00:25,GRAMUSDT,MACD kesişimi,AL,0.692,5m
+2026-12-31 00:25,ONDOUSDT,Bollinger + hacim patlaması,AL,0.1489,5m
+2026-12-31 00:25,ONDOUSDT,MACD kesişimi,AL,0.1489,5m
+2026-12-31 00:25,ONDOUSDT,Donchian kırılımı,AL,0.1489,5m
+2026-12-31 00:25,RWUSDUSDT,MACD kesişimi,SAT,0.9997,5m
+2026-12-31 00:25,FILUSDT,Bollinger + hacim patlaması,AL,0.456,5m
+2026-12-31 00:25,FILUSDT,MACD kesişimi,AL,0.456,5m
+2026-12-31 00:25,FILUSDT,Donchian kırılımı,AL,0.456,5m
+2026-12-31 00:25,EDENUSDT,MACD kesişimi,AL,0.04874,5m
+2026-12-31 00:25,MONUSDT,Bollinger + hacim patlaması,AL,0.009294,5m
+2026-12-31 00:25,MONUSDT,MACD kesişimi,AL,0.009294,5m
+2026-12-31 00:25,MONUSDT,Donchian kırılımı,AL,0.009294,5m
+2026-12-31 00:25,JSTUSDT,Supertrend dönüşü,SAT,0.18618,5m
+2026-12-31 00:25,OPUSDT,Bollinger + hacim patlaması,AL,0.0669,5m
+2026-12-31 00:25,OPUSDT,MACD kesişimi,AL,0.0669,5m
+2026-12-31 00:25,BANKUSDT,Bollinger + hacim patlaması,SAT,0.0154,5m
+2026-12-31 00:25,BIOUSDT,MACD kesişimi,AL,0.01379,5m
+2026-12-31 00:25,BIOUSDT,Donchian kırılımı,AL,0.01379,5m
+2026-12-31 00:25,ICPUSDT,Bollinger + hacim patlaması,AL,1.443,5m
+2026-12-31 00:25,ICPUSDT,MACD kesişimi,AL,1.443,5m
+2026-12-31 00:25,ICPUSDT,Donchian kırılımı,AL,1.443,5m
+2026-12-31 00:25,VETUSDT,Bollinger + hacim patlaması,AL,0.003983,5m
+2026-12-31 00:25,VETUSDT,Donchian kırılımı,AL,0.003983,5m

@@ -11451,3 +11451,5 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-31 17:10,2026-12-31 17:16,ONDOUSDT,SAT,-3,0.1307,14.6,0.00104368,0.132266,0.127569,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
 2026-12-31 17:15,2026-12-31 17:20,ONDOUSDT,SAT,-3,0.1314,22.9,0.00106913,0.133004,0.128193,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-31 17:30,2026-12-31 17:35,PENGUUSDT,SAT,-3,0.003528,34.8,1.75474e-05,0.00355432,0.00347536,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-31 17:35,2026-12-31 17:40,SOXLBUSDT,SAT,-3,33.03,29.9,0.216694,33.355,32.3799,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2026-12-31 17:35,2026-12-31 17:40,PENGUUSDT,SAT,-3,0.003534,38.2,1.69369e-05,0.00355941,0.00348319,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m

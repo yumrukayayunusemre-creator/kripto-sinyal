@@ -11470,3 +11470,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2026-12-31 20:10,2026-12-31 20:15,PENGUUSDT,SAT,-3,0.00352,42.1,1.61809e-05,0.00354427,0.00347146,EMA kesişimi | MACD kesişimi | Donchian kırılımı,evet,5m
 2026-12-31 20:15,2026-12-31 20:20,PENGUUSDT,SAT,-3,0.003521,42.6,1.60965e-05,0.00354514,0.00347271,EMA kesişimi | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
 2026-12-31 20:25,2026-12-31 20:31,ANTBUSDT,SAT,-3,143.4,40.1,0.403437,144.005,142.19,MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2026-12-31 20:30,2026-12-31 20:35,ANTBUSDT,SAT,-3,143.36,39.6,0.392477,143.949,142.183,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m

@@ -223,3 +223,12 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2027-01-01 16:10,2027-01-01 16:15,BNBUSDT,AL,3,464.5,62.3,0.82987,463.255,466.99,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2027-01-01 16:10,2027-01-01 16:15,INJUSDT,AL,3,5.09,61.1,0.0176561,5.06352,5.14297,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2027-01-01 16:10,2027-01-01 16:15,DASHUSDT,AL,3,34.05,65.0,0.135407,33.8469,34.4562,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2027-01-01 16:15,2027-01-01 16:20,SOLUSDT,AL,3,60.96,64.2,0.157271,60.7241,61.4318,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2027-01-01 16:15,2027-01-01 16:20,HYPEUSDT,AL,3,73.0,67.0,0.245768,72.6313,73.7373,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2027-01-01 16:15,2027-01-01 16:20,ENAUSDT,AL,3,0.1279,63.1,0.000693217,0.12686,0.12998,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2027-01-01 16:15,2027-01-01 16:20,PUMPUSDT,AL,5,0.003909,71.3,3.49929e-05,0.00385651,0.00401398,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2027-01-01 16:15,2027-01-01 16:20,UNIUSDT,AL,3,4.91,62.7,0.018145,4.88278,4.96443,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2027-01-01 16:15,2027-01-01 16:20,LINKUSDT,AL,3,7.565,63.7,0.0204683,7.5343,7.6264,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2027-01-01 16:15,2027-01-01 16:20,INJUSDT,AL,4,5.12,69.1,0.0186806,5.09198,5.17604,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2027-01-01 16:15,2027-01-01 16:20,HBARUSDT,AL,3,0.04423,65.1,0.000138618,0.0440221,0.0446459,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2027-01-01 16:15,2027-01-01 16:20,ZROUSDT,AL,3,0.6,66.4,0.00347045,0.594794,0.610411,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m

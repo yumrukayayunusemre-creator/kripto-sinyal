@@ -131,3 +131,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2027-01-01 09:50,2027-01-01 09:55,SOXSBUSDT,AL,3,41.81,70.6,0.0381177,41.7528,41.9244,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
 2027-01-01 09:55,2027-01-01 10:01,SOXSBUSDT,AL,3,41.83,72.2,0.0368236,41.7748,41.9405,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
 2027-01-01 10:05,2027-01-01 10:11,TURBOUSDT,SAT,-3,0.000521,33.3,8.55026e-06,0.000533825,0.000495349,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2027-01-01 10:10,2027-01-01 10:16,TURBOUSDT,SAT,-3,0.000519,32.2,8.3681e-06,0.000531552,0.000493896,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m

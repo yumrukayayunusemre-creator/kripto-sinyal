@@ -299,3 +299,12 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2027-01-01 21:10,2027-01-01 21:16,BICOUSDT,SAT,-5,0.00903,34.2,0.000188734,0.0093131,0.0084638,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2027-01-01 21:10,2027-01-01 21:16,ZAMAUSDT,SAT,-4,0.03696,36.1,0.000165131,0.0372077,0.0364646,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
 2027-01-01 21:10,2027-01-01 21:16,FFUSDT,SAT,-3,0.02294,38.4,8.08193e-05,0.0230612,0.0226975,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2027-01-01 22:40,2027-01-01 22:45,XRPUSDT,SAT,-3,0.7304,26.5,0.00314536,0.735118,0.720964,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2027-01-01 22:40,2027-01-01 22:45,PEPEUSDT,SAT,-3,3.49e-06,29.9,2.57468e-08,3.52862e-06,3.41276e-06,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2027-01-01 22:40,2027-01-01 22:45,PUMPUSDT,SAT,-3,0.003539,29.9,3.30243e-05,0.00358854,0.00343993,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2027-01-01 22:40,2027-01-01 22:45,AVAXUSDT,SAT,-3,5.442,28.8,0.0282423,5.48436,5.35727,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2027-01-01 22:40,2027-01-01 22:45,LTCUSDT,SAT,-3,39.43,28.4,0.187651,39.7115,38.867,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2027-01-01 22:40,2027-01-01 22:45,C98USDT,SAT,-3,0.00791,35.9,8.20722e-05,0.00803311,0.00766378,EMA kesişimi | Bollinger + hacim patlaması | MACD kesişimi,evet,5m
+2027-01-01 22:40,2027-01-01 22:45,FFUSDT,SAT,-3,0.02241,30.3,0.000130008,0.022605,0.02202,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2027-01-01 22:40,2027-01-01 22:45,ALGOUSDT,SAT,-3,0.1066,21.0,0.000706414,0.10766,0.104481,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2027-01-01 22:40,2027-01-01 22:45,SPELLUSDT,SAT,-3,4.88e-05,26.3,3.66672e-07,4.935e-05,4.77e-05,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m

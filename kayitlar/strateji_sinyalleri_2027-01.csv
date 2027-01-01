@@ -4835,3 +4835,31 @@ mum_zamani_utc,coin,strateji,yon,fiyat,periyot
 2027-01-01 17:05,QNTUSDT,Bollinger + hacim patlaması,AL,118.8,5m
 2027-01-01 17:05,QNTUSDT,MACD kesişimi,AL,118.8,5m
 2027-01-01 17:05,QNTUSDT,Donchian kırılımı,AL,118.8,5m
+2027-01-01 17:10,ZECUSDT,RSI dönüşü,SAT,1046.4,5m
+2027-01-01 17:10,SOLUSDT,Donchian kırılımı,AL,61.29,5m
+2027-01-01 17:10,BNBUSDT,Bollinger + hacim patlaması,AL,466.0,5m
+2027-01-01 17:10,ADAUSDT,Supertrend dönüşü,AL,0.1304,5m
+2027-01-01 17:10,ADAUSDT,Donchian kırılımı,AL,0.1304,5m
+2027-01-01 17:10,PEPEUSDT,Supertrend dönüşü,AL,3.71e-06,5m
+2027-01-01 17:10,NVDABUSDT,EMA kesişimi,AL,135.62,5m
+2027-01-01 17:10,NVDABUSDT,Supertrend dönüşü,AL,135.62,5m
+2027-01-01 17:10,NVDABUSDT,Donchian kırılımı,AL,135.62,5m
+2027-01-01 17:10,DOGEUSDT,Donchian kırılımı,AL,0.04671,5m
+2027-01-01 17:10,TAOUSDT,EMA kesişimi,AL,154.8,5m
+2027-01-01 17:10,SOXLBUSDT,EMA kesişimi,AL,33.79,5m
+2027-01-01 17:10,SOXLBUSDT,Supertrend dönüşü,AL,33.79,5m
+2027-01-01 17:10,SOXLBUSDT,Donchian kırılımı,AL,33.79,5m
+2027-01-01 17:10,TURBOUSDT,RSI dönüşü,SAT,0.000632,5m
+2027-01-01 17:10,MSTRBUSDT,Bollinger + hacim patlaması,AL,64.92,5m
+2027-01-01 17:10,FFUSDT,Stochastic RSI,SAT,0.02309,5m
+2027-01-01 17:10,MINAUSDT,MACD kesişimi,AL,0.0426,5m
+2027-01-01 17:10,MINAUSDT,Donchian kırılımı,AL,0.0426,5m
+2027-01-01 17:10,KORUBUSDT,EMA kesişimi,AL,5.84,5m
+2027-01-01 17:10,KORUBUSDT,Donchian kırılımı,AL,5.84,5m
+2027-01-01 17:10,TSTUSDT,Bollinger + hacim patlaması,AL,0.00991,5m
+2027-01-01 17:10,TSTUSDT,Donchian kırılımı,AL,0.00991,5m
+2027-01-01 17:10,MONUSDT,Supertrend dönüşü,AL,0.009091,5m
+2027-01-01 17:10,MONUSDT,Donchian kırılımı,AL,0.009091,5m
+2027-01-01 17:10,SOXSBUSDT,EMA kesişimi,SAT,41.78,5m
+2027-01-01 17:10,SOXSBUSDT,Bollinger + hacim patlaması,SAT,41.78,5m
+2027-01-01 17:10,SOXSBUSDT,Donchian kırılımı,SAT,41.78,5m

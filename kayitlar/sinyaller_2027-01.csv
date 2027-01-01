@@ -1,2 +1,5 @@
 mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_hedef,tetikleyenler,bildirildi,periyot
 2026-12-31 23:55,2027-01-01 00:01,REDUSDT,SAT,-3,0.1004,32.5,0.00047773,0.101117,0.0989668,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2027-01-01 00:00,2027-01-01 00:05,TURBOUSDT,SAT,-4,0.000522,34.1,8.54324e-06,0.000534815,0.00049637,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2027-01-01 00:00,2027-01-01 00:05,PROVEUSDT,SAT,-3,0.105,34.4,0.000681049,0.106022,0.102957,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2027-01-01 00:00,2027-01-01 00:05,FILUSDT,AL,3,0.4554,61.3,0.00106861,0.453797,0.458606,EMA kesişimi | MACD kesişimi | Donchian kırılımı,evet,5m

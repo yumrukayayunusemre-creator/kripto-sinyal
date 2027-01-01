@@ -289,3 +289,6 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2027-01-01 20:20,2027-01-01 20:25,MSTRBUSDT,SAT,-3,64.08,34.7,0.0786572,64.198,63.844,MACD kesişimi | Stochastic RSI | Donchian kırılımı,evet,5m
 2027-01-01 20:20,2027-01-01 20:25,INJUSDT,SAT,-3,5.046,32.3,0.0127355,5.0651,5.00779,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
 2027-01-01 20:20,2027-01-01 20:25,ARBUSDT,SAT,-3,0.0941,29.2,0.000241712,0.0944626,0.0933749,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2027-01-01 20:25,2027-01-01 20:31,ADAUSDT,SAT,-3,0.1268,27.9,0.000326315,0.127289,0.125821,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2027-01-01 20:25,2027-01-01 20:31,DOGEUSDT,SAT,-3,0.04589,28.9,8.17254e-05,0.0460126,0.0456448,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2027-01-01 20:25,2027-01-01 20:31,WLDUSDT,SAT,-3,0.2284,37.7,0.00067244,0.229409,0.226383,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,evet,5m

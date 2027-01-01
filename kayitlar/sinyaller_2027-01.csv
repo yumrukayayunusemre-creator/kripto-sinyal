@@ -133,3 +133,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2027-01-01 10:05,2027-01-01 10:11,TURBOUSDT,SAT,-3,0.000521,33.3,8.55026e-06,0.000533825,0.000495349,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2027-01-01 10:10,2027-01-01 10:16,TURBOUSDT,SAT,-3,0.000519,32.2,8.3681e-06,0.000531552,0.000493896,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
 2027-01-01 10:20,2027-01-01 10:25,TAOUSDT,SAT,-3,154.5,35.1,0.469003,155.204,153.093,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2027-01-01 10:25,2027-01-01 10:31,TAOUSDT,SAT,-3,154.5,35.1,0.471217,155.207,153.086,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m

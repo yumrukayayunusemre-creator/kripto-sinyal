@@ -4114,3 +4114,89 @@ mum_zamani_utc,coin,strateji,yon,fiyat,periyot
 2027-01-01 14:25,XPLUSDT,Bollinger + hacim patlaması,SAT,0.02498,5m
 2027-01-01 14:25,XPLUSDT,Donchian kırılımı,SAT,0.02498,5m
 2027-01-01 14:25,TSTUSDT,MACD kesişimi,SAT,0.00971,5m
+2027-01-01 14:30,ETHUSDT,Bollinger + hacim patlaması,SAT,1602.59,5m
+2027-01-01 14:30,ETHUSDT,Donchian kırılımı,SAT,1602.59,5m
+2027-01-01 14:30,ZECUSDT,Donchian kırılımı,SAT,1008.7,5m
+2027-01-01 14:30,SOLUSDT,Donchian kırılımı,SAT,60.2,5m
+2027-01-01 14:30,NEARUSDT,EMA kesişimi,SAT,2.661,5m
+2027-01-01 14:30,NEARUSDT,Bollinger + hacim patlaması,SAT,2.661,5m
+2027-01-01 14:30,NEARUSDT,Supertrend dönüşü,SAT,2.661,5m
+2027-01-01 14:30,NEARUSDT,Donchian kırılımı,SAT,2.661,5m
+2027-01-01 14:30,HYPEUSDT,Supertrend dönüşü,SAT,71.86,5m
+2027-01-01 14:30,BNBUSDT,Donchian kırılımı,SAT,460.6,5m
+2027-01-01 14:30,ENAUSDT,Donchian kırılımı,SAT,0.1259,5m
+2027-01-01 14:30,ADAUSDT,Bollinger + hacim patlaması,SAT,0.1282,5m
+2027-01-01 14:30,ADAUSDT,Supertrend dönüşü,SAT,0.1282,5m
+2027-01-01 14:30,ADAUSDT,Donchian kırılımı,SAT,0.1282,5m
+2027-01-01 14:30,PEPEUSDT,EMA kesişimi,SAT,3.64e-06,5m
+2027-01-01 14:30,PEPEUSDT,Bollinger + hacim patlaması,SAT,3.64e-06,5m
+2027-01-01 14:30,PEPEUSDT,Supertrend dönüşü,SAT,3.64e-06,5m
+2027-01-01 14:30,PEPEUSDT,Donchian kırılımı,SAT,3.64e-06,5m
+2027-01-01 14:30,NVDABUSDT,Bollinger + hacim patlaması,SAT,135.32,5m
+2027-01-01 14:30,NVDABUSDT,Donchian kırılımı,SAT,135.32,5m
+2027-01-01 14:30,SUIUSDT,EMA kesişimi,SAT,0.5551,5m
+2027-01-01 14:30,SUIUSDT,Bollinger + hacim patlaması,SAT,0.5551,5m
+2027-01-01 14:30,SUIUSDT,Donchian kırılımı,SAT,0.5551,5m
+2027-01-01 14:30,PUMPUSDT,Supertrend dönüşü,SAT,0.00377,5m
+2027-01-01 14:30,DOGEUSDT,Bollinger + hacim patlaması,SAT,0.04607,5m
+2027-01-01 14:30,DOGEUSDT,Donchian kırılımı,SAT,0.04607,5m
+2027-01-01 14:30,UNIUSDT,Bollinger + hacim patlaması,SAT,4.846,5m
+2027-01-01 14:30,UNIUSDT,Donchian kırılımı,SAT,4.846,5m
+2027-01-01 14:30,TAOUSDT,Bollinger + hacim patlaması,SAT,153.2,5m
+2027-01-01 14:30,TAOUSDT,Stochastic RSI,AL,153.2,5m
+2027-01-01 14:30,TAOUSDT,Donchian kırılımı,SAT,153.2,5m
+2027-01-01 14:30,LINKUSDT,Bollinger + hacim patlaması,SAT,7.471,5m
+2027-01-01 14:30,LINKUSDT,Donchian kırılımı,SAT,7.471,5m
+2027-01-01 14:30,ANTBUSDT,Bollinger + hacim patlaması,SAT,142.31,5m
+2027-01-01 14:30,ANTBUSDT,Donchian kırılımı,SAT,142.31,5m
+2027-01-01 14:30,MSTRBUSDT,Donchian kırılımı,SAT,63.92,5m
+2027-01-01 14:30,AVAXUSDT,Bollinger + hacim patlaması,SAT,5.622,5m
+2027-01-01 14:30,AVAXUSDT,Supertrend dönüşü,SAT,5.622,5m
+2027-01-01 14:30,AVAXUSDT,Donchian kırılımı,SAT,5.622,5m
+2027-01-01 14:30,LTCUSDT,Donchian kırılımı,SAT,39.71,5m
+2027-01-01 14:30,SNDKBUSDT,Bollinger + hacim patlaması,SAT,83.95,5m
+2027-01-01 14:30,SNDKBUSDT,Donchian kırılımı,SAT,83.95,5m
+2027-01-01 14:30,HBARUSDT,EMA kesişimi,SAT,0.0436,5m
+2027-01-01 14:30,HBARUSDT,Bollinger + hacim patlaması,SAT,0.0436,5m
+2027-01-01 14:30,HBARUSDT,Donchian kırılımı,SAT,0.0436,5m
+2027-01-01 14:30,ARBUSDT,Donchian kırılımı,SAT,0.0948,5m
+2027-01-01 14:30,ONDOUSDT,EMA kesişimi,SAT,0.1377,5m
+2027-01-01 14:30,ONDOUSDT,Bollinger + hacim patlaması,SAT,0.1377,5m
+2027-01-01 14:30,ONDOUSDT,Donchian kırılımı,SAT,0.1377,5m
+2027-01-01 14:30,INJUSDT,EMA kesişimi,SAT,5.019,5m
+2027-01-01 14:30,INJUSDT,Bollinger + hacim patlaması,SAT,5.019,5m
+2027-01-01 14:30,ZAMAUSDT,EMA kesişimi,SAT,0.03884,5m
+2027-01-01 14:30,ZAMAUSDT,Bollinger + hacim patlaması,SAT,0.03884,5m
+2027-01-01 14:30,ZAMAUSDT,Supertrend dönüşü,SAT,0.03884,5m
+2027-01-01 14:30,ZAMAUSDT,Donchian kırılımı,SAT,0.03884,5m
+2027-01-01 14:30,ENJUSDT,MACD kesişimi,SAT,0.01819,5m
+2027-01-01 14:30,MINAUSDT,MACD kesişimi,SAT,0.04113,5m
+2027-01-01 14:30,ALGOUSDT,Supertrend dönüşü,SAT,0.1105,5m
+2027-01-01 14:30,XAUTUSDT,Bollinger + hacim patlaması,SAT,3564.23,5m
+2027-01-01 14:30,XAUTUSDT,Donchian kırılımı,SAT,3564.23,5m
+2027-01-01 14:30,SPCXBUSDT,Donchian kırılımı,SAT,153.5,5m
+2027-01-01 14:30,AMPUSDT,MACD kesişimi,SAT,0.000463,5m
+2027-01-01 14:30,ZROUSDT,EMA kesişimi,SAT,0.586,5m
+2027-01-01 14:30,ZROUSDT,Bollinger + hacim patlaması,SAT,0.586,5m
+2027-01-01 14:30,ZROUSDT,Donchian kırılımı,SAT,0.586,5m
+2027-01-01 14:30,GRAMUSDT,Bollinger + hacim patlaması,SAT,0.692,5m
+2027-01-01 14:30,GRAMUSDT,Supertrend dönüşü,SAT,0.692,5m
+2027-01-01 14:30,GRAMUSDT,Donchian kırılımı,SAT,0.692,5m
+2027-01-01 14:30,REDUSDT,Donchian kırılımı,SAT,0.09944,5m
+2027-01-01 14:30,MONUSDT,Bollinger + hacim patlaması,SAT,0.009048,5m
+2027-01-01 14:30,MONUSDT,Supertrend dönüşü,SAT,0.009048,5m
+2027-01-01 14:30,MONUSDT,Donchian kırılımı,SAT,0.009048,5m
+2027-01-01 14:30,KORUBUSDT,Bollinger + hacim patlaması,SAT,5.79,5m
+2027-01-01 14:30,KORUBUSDT,Donchian kırılımı,SAT,5.79,5m
+2027-01-01 14:30,TSTUSDT,EMA kesişimi,SAT,0.00961,5m
+2027-01-01 14:30,TSTUSDT,Bollinger + hacim patlaması,SAT,0.00961,5m
+2027-01-01 14:30,TSTUSDT,Supertrend dönüşü,SAT,0.00961,5m
+2027-01-01 14:30,TIAUSDT,Bollinger + hacim patlaması,SAT,0.2593,5m
+2027-01-01 14:30,TIAUSDT,Donchian kırılımı,SAT,0.2593,5m
+2027-01-01 14:30,XLMUSDT,EMA kesişimi,SAT,0.1068,5m
+2027-01-01 14:30,XLMUSDT,Bollinger + hacim patlaması,SAT,0.1068,5m
+2027-01-01 14:30,XLMUSDT,Supertrend dönüşü,SAT,0.1068,5m
+2027-01-01 14:30,XLMUSDT,Donchian kırılımı,SAT,0.1068,5m
+2027-01-01 14:30,QNTUSDT,EMA kesişimi,SAT,115.49,5m
+2027-01-01 14:30,QNTUSDT,Bollinger + hacim patlaması,SAT,115.49,5m
+2027-01-01 14:30,QNTUSDT,Donchian kırılımı,SAT,115.49,5m

@@ -48,3 +48,6 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2027-01-01 03:30,2027-01-01 03:35,TSTUSDT,AL,3,0.01009,63.6,3.67739e-05,0.0100348,0.0102003,MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2027-01-01 03:35,2027-01-01 03:40,ONDOUSDT,SAT,-3,0.1368,35.9,0.000517328,0.137576,0.135248,EMA kesişimi | Supertrend dönüşü | Donchian kırılımı,evet,5m
 2027-01-01 04:00,2027-01-01 04:05,SOXSBUSDT,SAT,-3,41.44,23.1,0.0624165,41.5336,41.2528,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
+2027-01-01 04:05,2027-01-01 04:10,SOXSBUSDT,SAT,-3,41.39,20.9,0.0615296,41.4823,41.2054,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2027-01-01 04:05,2027-01-01 04:10,COWUSDT,SAT,-3,0.1323,38.9,0.000511044,0.133067,0.130767,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
+2027-01-01 04:05,2027-01-01 04:10,FFUSDT,AL,3,0.02371,66.4,0.000200439,0.0234093,0.0243113,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m

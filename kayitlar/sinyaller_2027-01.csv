@@ -393,3 +393,12 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2027-01-02 05:25,2027-01-02 05:31,ICPUSDT,SAT,-3,1.313,32.3,0.00405091,1.31908,1.30085,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
 2027-01-02 05:25,2027-01-02 05:31,DOTUSDT,SAT,-3,0.495,14.8,0.00167662,0.497515,0.48997,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,evet,5m
 2027-01-02 05:25,2027-01-02 05:31,SPELLUSDT,SAT,-4,4.7e-05,34.0,1.49416e-07,4.72241e-05,4.65518e-05,Bollinger + hacim patlaması | MACD kesişimi | Stochastic RSI | Donchian kırılımı,hayır (bekleme süresi),5m
+2027-01-02 05:30,2027-01-02 05:36,BNBUSDT,SAT,-3,446.1,37.7,0.917717,447.477,443.347,Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2027-01-02 05:30,2027-01-02 05:36,DOGEUSDT,SAT,-3,0.04365,38.5,0.000103803,0.0438057,0.0433386,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2027-01-02 05:30,2027-01-02 05:36,PEPEUSDT,SAT,-3,3.42e-06,35.0,1.60505e-08,3.44408e-06,3.37185e-06,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2027-01-02 05:30,2027-01-02 05:36,LTCUSDT,SAT,-3,38.01,23.6,0.148393,38.2326,37.5648,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2027-01-02 05:30,2027-01-02 05:36,ZROUSDT,SAT,-3,0.533,34.6,0.00236491,0.536547,0.525905,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2027-01-02 05:30,2027-01-02 05:36,TIAUSDT,SAT,-3,0.2326,28.9,0.000936059,0.234004,0.229792,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2027-01-02 05:30,2027-01-02 05:36,KORUBUSDT,SAT,-3,5.46,37.4,0.0140007,5.481,5.418,MACD kesişimi | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m
+2027-01-02 05:30,2027-01-02 05:36,ICPUSDT,SAT,-3,1.313,32.3,0.00397585,1.31896,1.30107,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
+2027-01-02 05:30,2027-01-02 05:36,SPELLUSDT,SAT,-3,4.7e-05,34.0,1.38743e-07,4.72081e-05,4.65838e-05,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m

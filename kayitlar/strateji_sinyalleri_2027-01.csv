@@ -6644,3 +6644,10 @@ mum_zamani_utc,coin,strateji,yon,fiyat,periyot
 2027-01-02 01:20,MSTRBUSDT,Stochastic RSI,SAT,61.0,5m
 2027-01-02 01:20,HEMIUSDT,Donchian kırılımı,SAT,0.00212,5m
 2027-01-02 01:20,DASHUSDT,Donchian kırılımı,SAT,31.71,5m
+2027-01-02 01:25,BICOUSDT,RSI dönüşü,AL,0.00856,5m
+2027-01-02 01:25,MSTRBUSDT,Supertrend dönüşü,AL,61.25,5m
+2027-01-02 01:25,REDUSDT,Bollinger + hacim patlaması,AL,0.10919,5m
+2027-01-02 01:25,REDUSDT,Donchian kırılımı,AL,0.10919,5m
+2027-01-02 01:25,C98USDT,MACD kesişimi,AL,0.00767,5m
+2027-01-02 01:25,XPLUSDT,EMA kesişimi,AL,0.0228,5m
+2027-01-02 01:25,CRCLBUSDT,Supertrend dönüşü,AL,42.56,5m

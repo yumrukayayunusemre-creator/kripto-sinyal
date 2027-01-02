@@ -6319,3 +6319,9 @@ mum_zamani_utc,coin,strateji,yon,fiyat,periyot
 2027-01-02 00:00,TIAUSDT,Stochastic RSI,SAT,0.2415,5m
 2027-01-02 00:00,ONDOUSDT,Stochastic RSI,SAT,0.1353,5m
 2027-01-02 00:00,XLMUSDT,Stochastic RSI,SAT,0.1043,5m
+2027-01-02 00:05,SOLUSDT,Donchian kırılımı,SAT,58.32,5m
+2027-01-02 00:05,HOMEUSDT,MACD kesişimi,SAT,0.00891,5m
+2027-01-02 00:05,BICOUSDT,Supertrend dönüşü,SAT,0.00889,5m
+2027-01-02 00:05,TURBOUSDT,Bollinger + hacim patlaması,AL,0.000604,5m
+2027-01-02 00:05,TURBOUSDT,Donchian kırılımı,AL,0.000604,5m
+2027-01-02 00:05,HEMIUSDT,MACD kesişimi,SAT,0.00217,5m

@@ -431,3 +431,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2027-01-02 08:10,2027-01-02 08:15,AVAXUSDT,SAT,-3,5.299,38.8,0.0197637,5.32865,5.23971,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,evet,5m
 2027-01-02 08:15,2027-01-02 08:20,AVAXUSDT,SAT,-3,5.273,33.2,0.0211377,5.30471,5.20959,EMA kesişimi | Bollinger + hacim patlaması | Donchian kırılımı,hayır (bekleme süresi),5m
 2027-01-02 08:20,2027-01-02 08:25,STRKUSDT,SAT,-4,0.07485,39.5,0.000803271,0.0760549,0.0724402,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,evet,5m
+2027-01-02 08:25,2027-01-02 08:31,STRKUSDT,SAT,-4,0.07448,37.1,0.000828752,0.0757231,0.0719937,EMA kesişimi | Bollinger + hacim patlaması | Supertrend dönüşü | Donchian kırılımı,hayır (bekleme süresi),5m

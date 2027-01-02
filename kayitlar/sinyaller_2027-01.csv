@@ -440,3 +440,4 @@ mum_zamani_utc,tarama_zamani_utc,coin,yon,puan,fiyat,rsi,atr,ornek_stop,ornek_he
 2027-01-02 09:55,2027-01-02 10:01,KORUBUSDT,SAT,-3,5.29,33.5,0.0152928,5.31294,5.24412,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
 2027-01-02 10:00,2027-01-02 10:05,SOXLBUSDT,SAT,-3,30.97,37.3,0.105652,31.1285,30.653,Bollinger + hacim patlaması | MACD kesişimi | Donchian kırılımı,hayır (bekleme süresi),5m
 2027-01-02 10:00,2027-01-02 10:05,MSTRBUSDT,SAT,-3,60.3,39.8,0.107934,60.4619,59.9762,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
+2027-01-02 10:05,2027-01-02 10:10,ICPUSDT,SAT,-3,1.306,40.0,0.00359045,1.31139,1.29523,EMA kesişimi | MACD kesişimi | Supertrend dönüşü,evet,5m
